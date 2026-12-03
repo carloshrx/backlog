@@ -15,6 +15,8 @@ ambient occ hdao high
 
 # Walkthrough help
 
+[Jegged](https://jegged.com/Games/Final-Fantasy-X/)
+
 My first advice would be on the actual challenge. In addition to no sphere grid, I would add no summoning and no trio of 9999/quartet of 9. Either of those will allow you to break the game even in NSG.
 
 There are a few key items that you need to get for NSG challenges:
