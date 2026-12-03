@@ -782,7 +782,7 @@ Omega Ruins
 
 https://jegged.com/Games/Final-Fantasy-X/Side-Quests/Omega-Ruins.html
 
-# Input (troubleshooting)
+# Input START HERE (troubleshooting)
 
 https://jegged.com/Games/Final-Fantasy-X/Tips-and-Tricks/Best-Armor.html
 https://www.reddit.com/r/ffx/comments/emxjrj/jumbo_flan_strategy/?tl=pt-br
@@ -857,7 +857,7 @@ Three Mages Aeon
 Belgemine final fight
 Omega ruins clear
 Inside sin
-Rikku, Kima and lulu level up (starting from don Berry)
+Rikku, Kimahri and lulu level up (starting from don Berry)
 
 # Monster arena
 
