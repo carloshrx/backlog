@@ -861,6 +861,11 @@ Omega ruins clear
 Inside sin
 Rikku, Kimahri and lulu level up (starting from don Berry)
 
+## Inside Sin
+
+phantom ring
+special sphere
+wizard lance
 # Monster arena
 
 Besaid dingo, condor, waterflan 3/3
