@@ -32,6 +32,7 @@ Hitmaker
 
 ## Origin
 
+Hyperpop Quanto pior o lobby melhor a comp
 ## Unique
 # Tftflow
 
