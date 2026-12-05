@@ -6,18 +6,26 @@
 
 ==🔴ITEM > ECO > ECO==
 
-| Champion |                Default                |                      BIS                       |           Alt1            |                  Alt2                   |
-| :------: | :-----------------------------------: | :--------------------------------------------: | :-----------------------: | :-------------------------------------: |
-|  Amumu   |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        | Gargoyle + Warmg + Spirit |  Crownguard + Gargoyle + Spirit/Warmg   |
-|  Viego   | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak |       BT + IE + DD        | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
-|  Briar   |        DD + BT + Sterak/Titan         |                       -                        |    BT + Sterak + Titan    |     Guinso + Titan + Sterak/BT/Hoj      |
-|          |                                       |                                                |                           |                                         |
+| Champion <br>(first to last) |                Default                |                      BIS                       |            Alt1            |                  Alt2                   |
+| :--------------------------: | :-----------------------------------: | :--------------------------------------------: | :------------------------: | :-------------------------------------: |
+|            Amumu             |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        | Gargoyle + Warmg + Spirit  |  Crownguard + Gargoyle + Spirit/Warmg   |
+|            Viego             | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak |        BT + IE + DD        | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
+|            Briar             |        DD + BT + Sterak/Titan         |                       -                        |    BT + Sterak + Titan     |     Guinso + Titan + Sterak/BT/Hoj      |
+|             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        | Lastwhisper + Hoj + Sterak |                    -                    |
+
+|     |     |
+| --- | --- |
+|     |     |
 
 ## Draven Viego
 
 ## Illbeats Draven
 
 ## Malzahar Reroll
+
+# Item table
+
+
 
 # Openings
 
