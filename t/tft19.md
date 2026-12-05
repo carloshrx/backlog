@@ -13,6 +13,7 @@
 |            Briar             |        DD + BT + Sterak/Titan         |                       -                        |    BT + Sterak + Titan     |     Guinso + Titan + Sterak/BT/Hoj      |
 |             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        | Lastwhisper + Hoj + Sterak |                  -<br>                  |
 |            Garen             |                Sunfire                |                                                |                            |                                         |
+|        Slayer Emblem         |         Camille > Nidalee C5          |                                                |                            |                                         |
 
 | 2-1 | Level to 4 if strong                                                                                  |
 | --- | ----------------------------------------------------------------------------------------------------- |
