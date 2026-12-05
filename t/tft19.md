@@ -1,5 +1,5 @@
-# Origin 
-# Sinergy
+# Openings
+
 
 # Traits
 
