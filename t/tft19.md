@@ -1,5 +1,14 @@
+# Compositions
+
+
 # Openings
 
+| Condition  | Unit                                                          | Composition                                                                                     |
+| ---------- | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+|            |                                                               |                                                                                                 |
+|            |                                                               |                                                                                                 |
+|            |                                                               |                                                                                                 |
+| Orb or 1-4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | Emo Slayers ?<br>Illbeats Draven ?<br>Trickshot Draven ?<br>Malzahar Reroll ?<br>Draven Viego ? |
 
 # Traits
 
