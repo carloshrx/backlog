@@ -11,12 +11,25 @@
 |            Amumu             |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        | Gargoyle + Warmg + Spirit  |  Crownguard + Gargoyle + Spirit/Warmg   |
 |            Viego             | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak |        BT + IE + DD        | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
 |            Briar             |        DD + BT + Sterak/Titan         |                       -                        |    BT + Sterak + Titan     |     Guinso + Titan + Sterak/BT/Hoj      |
-|             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        | Lastwhisper + Hoj + Sterak |                    -                    |
+|             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        | Lastwhisper + Hoj + Sterak |                  -<br>                  |
+|            Garen             |                Sunfire                |                                                |                            |                                         |
 
-|     |     |
-| --- | --- |
-|     |     |
+| 2-1 | Level to 4 if strong                                                                                  |
+| --- | ----------------------------------------------------------------------------------------------------- |
+| 2-5 | Level to 5, unless on 3 loss streak                                                                   |
+| 3-2 | Level to 6, unless it places you below 30g                                                            |
+| 3-5 | Stay level 6, unless you can stay above 50g on 7 or you are below 40 HP and can stay above 30g on 7   |
+| 4-1 | Level to 7, roll until board mostly upgraded. Never go below 10g even if missing tank or carry        |
+| 4-2 | Build up to 50g, slow roll to 50g until 5-1                                                           |
+| 4-5 | If below ~25 HP, sometimes you must roll until you hit here. Not ideal                                |
+| 5-1 | Roll until you hit 3-star carry and tank. Can go to 0g. Only greed gold if you are above ~60 HP       |
+| 5-2 | If you hit, you can level to 8. Otherwise stay 7. Holds true for every round for the rest of the game |
 
+- Best to play this line from Viego opener with ideally an item augment, item encounter, or item slam so you can farm takedowns on him to scale his ability early
+- While Evenshroud on Garen with 3 real tank items on Amumu is ideal, it is almost impossible to itemize your champions if you do this. Instead, you can build Last Whisper and itemize Viego or Briar with it and aim to move to Yone late game.
+- While you can do the same transition from Amumu to Garen (put Evenshroud on Amumu, move to Garen once you have 3 real tank items), the issue with this is the line requires Amumu to be as tanky as possible so it is likely better to accept a suboptimal utility item on a carry rather than Amumu.
+- Sunder is more important than Antiheal in most games if you can only build 1
+- Due to how many units you want items on by Stage 5 and the fact you want items on Viego early to farm takedowns, item augments and encounters are quite good for this line
 ## Draven Viego
 
 ## Illbeats Draven
