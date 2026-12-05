@@ -4,6 +4,13 @@
 
 ## Emo Slayers
 
+==🔴ITEM > ECO > ECO==
+
+| Champion |              Default               |                     BIS                     |           Alt1            |                 Alt2                 |
+| :------: | :--------------------------------: | :-----------------------------------------: | :-----------------------: | :----------------------------------: |
+|  Amumu   | Gargoyle + Gargoyle + Spirit/Warmg |                      -                      | Gargoyle + Warmg + Spirit | Crownguard + Gargoyle + Spirit/Warmg |
+|  Viego   |            Night + IE +            | Silvermere (forge) + Blue + Night/IE/Sterak |                           |                                      |
+
 ## Draven Viego
 
 ## Illbeats Draven
