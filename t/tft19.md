@@ -117,9 +117,19 @@ Orb
 
 Trait
 
-| Beach Pop Circlet<br>Beach Pop Crown | Beach Pop |
-| ------------------------------------ | --------- |
-|                                      |           |
+| Beach Pop Circlet<br>Beach Pop Crown | Beach Pop           |
+| ------------------------------------ | ------------------- |
+| Illbeats Circlet<br>Illbeats Crown   | Illbeats Draven<br> |
+| Immortalized in Theater              | Classical Jhin 9 S  |
+| K/DA Circlet<br>                     |                     |
+| K/DA Crown<br>                       |                     |
+| reroll.exe<br>                       |                     |
+| Spreading Roots<br>                  |                     |
+| Star Power<br>                       |                     |
+| The Immortal Journey<br>             |                     |
+| Unearthed Treasure<br>               |                     |
+| Urf's Grab Bag<br>                   |                     |
+|                                      |                     |
 
 
 # Traits
