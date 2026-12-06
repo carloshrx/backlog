@@ -72,12 +72,12 @@ Final Board
 
 # Openings
 
-| Condition  | Unit                                                          | Composition                                                                                                                     |
-| ---------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-|            |                                                               |                                                                                                                                 |
-|            |                                                               |                                                                                                                                 |
-|            |                                                               |                                                                                                                                 |
-| Orb or 1-4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | <a href="Emo Slayers (A)">Emo Slayers (A)</a><br>Illbeats Draven ?<br>Trickshot Draven ?<br>Malzahar Reroll ?<br>Draven Viego ? |
+| Condition  | Unit                                                          | Composition                                                                                                                      |
+| ---------- | ------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+|            |                                                               |                                                                                                                                  |
+|            |                                                               |                                                                                                                                  |
+|            |                                                               |                                                                                                                                  |
+| Orb or 1-4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | <a href="#Emo Slayers (A)">Emo Slayers (A)</a><br>Illbeats Draven ?<br>Trickshot Draven ?<br>Malzahar Reroll ?<br>Draven Viego ? |
 
 # Traits
 
