@@ -4,9 +4,9 @@
 
 ## Emo Slayers (B)
 
-==🟡AUGS: ITEM > ECO > ECO==
+==🟡AUGS: 1. ITEM > 2. ECO > 3. ECO==
 
-==🟡ITEMCORE: IE > Gargoyle > Evenshroud==
+==🟡ITEMCORE: 1. IE > 2. Gargoyle > 3. Evenshroud==
 
 | Champion <br>(first to last) |                Default                |                      BIS                       |            Alt1            |                  Alt2                   |
 | :--------------------------: | :-----------------------------------: | :--------------------------------------------: | :------------------------: | :-------------------------------------: |
