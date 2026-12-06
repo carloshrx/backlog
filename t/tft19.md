@@ -74,6 +74,25 @@ Final Board
 
 # Openings
 
+Openers
+
+| Amumu  |                                                                                   |
+| ------ | --------------------------------------------------------------------------------- |
+| Ez     | Zeri Fast9                                                                        |
+| Kayn   | Classical Jhin                                                                    |
+| Kennen | Classical Jhin<br>Hes Eletric Kennen<br>Renata Bodyguards<br>Jax Seraphine Reroll |
+| Lilia  | Classical Jhin<br>Trickshot Draven                                                |
+|        |                                                                                   |
+|        |                                                                                   |
+|        |                                                                                   |
+|        |                                                                                   |
+|        |                                                                                   |
+|        |                                                                                   |
+|        |                                                                                   |
+|        |                                                                                   |
+| Zoe    |                                                                                   |
+
+
 Augment
 
 | Augment                  | Composition                                                      |     |
