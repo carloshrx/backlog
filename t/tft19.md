@@ -1,3 +1,6 @@
+# Activity
+
+- [ ] Openers Custom: filling all the comps; (im here)
 # Anchor
 
 adicione o código antes do título ou envolvendo o título que deseja linkar
@@ -15,7 +18,7 @@ Depois inclua a referência como link no texto onde desejar
 
 ==🟡AUGS: 1. ITEM > 2. ECO > 3. ECO==
 
-==🟡ITEMCORE: 1. IE > 2. Gargoyle > 3. Evenshroud==
+==🟡ITEMCORE: 1. IE or Lastwhisper > 2. Gargoyle > 3. Evenshroud==
 
 | Champion <br>(first to last) |                Default                |                      BIS                       |            Alt1            |                  Alt2                   |
 | :--------------------------: | :-----------------------------------: | :--------------------------------------------: | :------------------------: | :-------------------------------------: |
