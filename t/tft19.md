@@ -2,7 +2,7 @@
 
 # Compositions
 
-## Emo Slayers (B)
+## Emo Slayers (A)
 
 ==🟡AUGS: 1. ITEM > 2. ECO > 3. ECO==
 
