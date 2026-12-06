@@ -15,7 +15,7 @@ Depois inclua a referência como link no texto onde desejar
 
 # Compositions
 
-## Emo Slayers A
+## Emo Slayers A-S
 
 ==🟡AUGS: 1. ITEM > 2. ECO > 3. ECO==
 
@@ -74,17 +74,48 @@ Final Board
 
 # Openings
 
-| Condition                | Unit                                                          | Composition                                                                                                                                                                                                 |     |
-| ------------------------ | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| Capital Gains            |                                                               | [Zeri Fast9 S](#Zeri%20Fast9%20S)                                                                                                                                                                           |     |
-| Chalice of Power         |                                                               | Hyperpop Reroll S<br>Malzahar Reroll S                                                                                                                                                                      |     |
-| Cloning                  |                                                               | Alistar Aurora S                                                                                                                                                                                            |     |
-| Commerce Core            |                                                               | Choreographer Ahri S<br>Classical Jhin S                                                                                                                                                                    |     |
-| Deadlier Blades          |                                                               | [Emo Slayers A](#Emo%20Slayers%20A)                                                                                                                                                                         |     |
-|                          |                                                               |                                                                                                                                                                                                             |     |
-|                          |                                                               |                                                                                                                                                                                                             |     |
-|                          |                                                               |                                                                                                                                                                                                             |     |
-| Orb or 1-1:4<br>Champion | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | [Emo Slayers A](#Emo%20Slayers%20A)<br>[Illbeats Draven](#Illbeats%20Draven) ?<br>[Trickshot Draven](#Trickshot%20Draven) ?<br>[Malzahar Reroll](#Malzahar%20Reroll) ?<br>[Draven Viego](#Draven%20Viego) ? |     |
+Augment
+
+| Augment                  | Composition                                                      |     |
+| ------------------------ | ---------------------------------------------------------------- | --- |
+| Capital Gains            | [Zeri Fast9 S](#Zeri%20Fast9%20S)                                |     |
+| Chalice of Power         | Hyperpop Reroll S<br>Malzahar Reroll S                           |     |
+| Cloning                  | Alistar Aurora S                                                 |     |
+| Commerce Core            | Choreographer Ahri S<br>Classical Jhin S                         |     |
+| Deadlier Blades          | [Emo Slayers A-S](#Emo%20Slayers%20A)                            |     |
+| Double Trouble           | [Emo Slayers A-S](#Emo%20Slayers%20A-S)<br>[Malzahar Reroll S]() |     |
+| Epic Rolldown            | Choreographer Ahri S<br>Classical Jhin S                         |     |
+| Felling Lucky            | Zeri Fast9 S                                                     |     |
+| Glass Canon              | Classical Jhin S                                                 |     |
+| Hedge Found              | Zeri Fast9 S                                                     |     |
+| Immortalized in Theater  | Classical Jhin 9 S                                               |     |
+| Invested                 | Zeri Fast9 S                                                     |     |
+| KDA Circlet<br>KDA Crown | Dancin Prancin Lilia                                             |     |
+| Knowledge Download       | Choreographer Ahri S<br>Classical Jhin S<br>Zeri Fast9 S         |     |
+| Late Game Scaling        | Zeri Fast9 S                                                     |     |
+| Late Game Speciallist    | Zeri Fast9 S                                                     |     |
+| Level UP                 | Zeri Fast9 S                                                     |     |
+| Money Hungry             | Choreographer Ahri S<br>Classical Jhin S<br>Zeri Fast9 S         |     |
+| Money Monson             | Zeri Fast9 S                                                     |     |
+| One, Two, Five!          | Zeri Fast9 S                                                     |     |
+| Patient Study            | Choreographer Ahri S<br>Classical Jhin S                         |     |
+| Prismatic Ticket         | KDA Reroll S+                                                    |     |
+| Promised Protection      | Alistar Aurora                                                   |     |
+| Rolling For Days         | Choreographer Ahri S<br>Classical Jhin S<br>Zeri Fast9 S         |     |
+| Shopping Spree           | Choreographer Ahri S<br>Classical Jhin S                         |     |
+| Slammin                  | Choreographer Ahri S<br>Classical Jhin S<br>Zeri Fast9 S         |     |
+| Slice of Life            | Choreographer Ahri S<br>Classical Jhin S<br>Zeri Fast9           |     |
+| Swordsmith               | Draven Viego                                                     |     |
+| Time Skip                | Gu Feng                                                          |     |
+| Upward Mobility          | Zeri Fast9 S                                                     |     |
+| Weight The Worth         | Axe Crescendo Olaf<br>Bite Marks Elise                           |     |
+
+Orb 
+
+| Orb 1-1:4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | [Emo Slayers A-S](#Emo%20Slayers%20A-S)<br>[Illbeats Draven](#Illbeats%20Draven) ?<br>[Trickshot Draven](#Trickshot%20Draven) ?<br>[Malzahar Reroll](#Malzahar%20Reroll) ?<br>[Draven Viego](#Draven%20Viego) ? |
+| --------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
+
 
 # Traits
 
