@@ -1,3 +1,12 @@
+# Anchor
+
+adicione o código antes do título ou envolvendo o título que deseja linkar
+
+`<a id="1.1. Título A></a>` 
+	 
+Depois inclua a referência como link no texto onde desejar
+	 
+`<a href="#1.1. Título A"></a>` 
 # Bis
 
 # Compositions
@@ -92,6 +101,8 @@ Hitmaker
 
 Hyperpop Quanto pior o lobby melhor a comp
 ## Unique
+
+#
 # Tftflow
 
 https://tftflow.com/
