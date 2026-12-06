@@ -2,7 +2,7 @@
 
 adicione o código antes do título ou envolvendo o título que deseja linkar
 
-`<a id="1.1. Título A></a>` 
+`<a id="1.1. Título A"></a>` 
 	 
 Depois inclua a referência como link no texto onde desejar
 	 
@@ -11,7 +11,7 @@ Depois inclua a referência como link no texto onde desejar
 
 # Compositions
 
-## Emo Slayers (A)
+## <a href="#Emo Slayers (A)">Emo Slayers (A)</a>
 
 ==🟡AUGS: 1. ITEM > 2. ECO > 3. ECO==
 
@@ -19,9 +19,9 @@ Depois inclua a referência como link no texto onde desejar
 
 | Champion <br>(first to last) |                Default                |                      BIS                       |            Alt1            |                  Alt2                   |
 | :--------------------------: | :-----------------------------------: | :--------------------------------------------: | :------------------------: | :-------------------------------------: |
-|            Amumu             |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        | Gargoyle + Warmg + Spirit  |  Crownguard + Gargoyle + Spirit/Warmg   |
-|            Viego             | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak |        BT + IE + DD        | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
-|            Briar             |        DD + BT + Sterak/Titan         |                       -                        |    BT + Sterak + Titan     |     Guinso + Titan + Sterak/BT/Hoj      |
+|           Amumu★★★           |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        | Gargoyle + Warmg + Spirit  |  Crownguard + Gargoyle + Spirit/Warmg   |
+|           Viego★★★           | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak |        BT + IE + DD        | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
+|           Briar★★★           |        DD + BT + Sterak/Titan         |                       -                        |    BT + Sterak + Titan     |     Guinso + Titan + Sterak/BT/Hoj      |
 |             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        | Lastwhisper + Hoj + Sterak |                  -<br>                  |
 |            Garen             |                Sunfire                |                                                |                            |                                         |
 |        Slayer Emblem         |         Camille > Nidalee C5          |                                                |                            |                                         |
@@ -39,9 +39,14 @@ Depois inclua a referência como link no texto onde desejar
 
 Transition
 
-
+| lv4 | olaf  | gnar   | kayn | viego |       |      |       |
+| --- | ----- | ------ | ---- | ----- | ----- | ---- | ----- |
+| lv5 | amumu | camile | kayn | viego | briar |      |       |
+| lv6 | amumu | camile | kayn | viego | briar | kat  |       |
+| lv7 | amumu | camile | kayn | viego | briar | yone | yasuo |
 
 Final Board
++ Garen Slayer Emblem
 
 |      |        |     |       | Amumu |      |       |
 | ---- | ------ | --- | ----- | ----- | ---- | ----- |
@@ -67,12 +72,12 @@ Final Board
 
 # Openings
 
-| Condition  | Unit                                                          | Composition                                                                                     |
-| ---------- | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-|            |                                                               |                                                                                                 |
-|            |                                                               |                                                                                                 |
-|            |                                                               |                                                                                                 |
-| Orb or 1-4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | Emo Slayers ?<br>Illbeats Draven ?<br>Trickshot Draven ?<br>Malzahar Reroll ?<br>Draven Viego ? |
+| Condition  | Unit                                                          | Composition                                                                                         |
+| ---------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+|            |                                                               |                                                                                                     |
+|            |                                                               |                                                                                                     |
+|            |                                                               |                                                                                                     |
+| Orb or 1-4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | Emo Slayers (A) ?<br>Illbeats Draven ?<br>Trickshot Draven ?<br>Malzahar Reroll ?<br>Draven Viego ? |
 
 # Traits
 
