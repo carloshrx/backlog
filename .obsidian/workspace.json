@@ -52,7 +52,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -116,7 +116,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "r/roadmap-git.md",
+                "file": "t/tft19.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -241,8 +241,10 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "b2c7832fb0b2e0a7",
+  "active": "47765ff23162e3bc",
   "lastOpenFiles": [
+    "r/roadmap-git.md",
+    "i/investigar-proposito.md",
     "t/tft19.md",
     "templates/template-common.md",
     "dailynote/2026-12-6º.md",
@@ -267,8 +269,6 @@
     "dailynote/2026-11-24º.md",
     "a/agenda26.md",
     "dailynote/2026-11-23º.md",
-    "c/cama.md",
-    "dailynote/2026-11-22º.md",
     "Pasted image 20261120231927.png",
     "a/admin-fin",
     "Pasted image 20261112193720.png",

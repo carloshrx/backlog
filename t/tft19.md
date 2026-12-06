@@ -68,8 +68,6 @@ Final Board
 
 # Item table
 
-
-
 # Openings
 
 | Condition  | Unit                                                          | Composition                                                                                                                       |
