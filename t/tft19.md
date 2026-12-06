@@ -121,15 +121,15 @@ Trait
 | ------------------------------------ | ------------------- |
 | Illbeats Circlet<br>Illbeats Crown   | Illbeats Draven<br> |
 | Immortalized in Theater              | Classical Jhin 9 S  |
-| K/DA Circlet<br>                     |                     |
-| K/DA Crown<br>                       |                     |
-| reroll.exe<br>                       |                     |
-| Spreading Roots<br>                  |                     |
-| Star Power<br>                       |                     |
-| The Immortal Journey<br>             |                     |
-| Unearthed Treasure<br>               |                     |
-| Urf's Grab Bag<br>                   |                     |
-|                                      |                     |
+| K/DA Circlet<br>                     | KDA Reroll          |
+| K/DA Crown<br>                       | KDA Reroll          |
+| reroll.exe<br>                       | Hyperpop Reroll     |
+| Spreading Roots<br>                  | KDA Reroll<br>Rock  |
+| Star Power<br>                       | KDA Reroll          |
+| The Immortal Journey<br>             | Gu Feng             |
+| Unearthed Treasure<br>               | Beach Pop           |
+| Urf's Grab Bag<br>                   | KDA Reroll          |
+
 
 
 # Traits
