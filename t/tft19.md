@@ -33,6 +33,7 @@
 - While you can do the same transition from Amumu to Garen (put Evenshroud on Amumu, move to Garen once you have 3 real tank items), the issue with this is the line requires Amumu to be as tanky as possible so it is likely better to accept a suboptimal utility item on a carry rather than Amumu.
 - Sunder is more important than Antiheal in most games if you can only build 1
 - Due to how many units you want items on by Stage 5 and the fact you want items on Viego early to farm takedowns, item augments and encounters are quite good for this line
+
 ## Draven Viego
 
 ## Illbeats Draven
