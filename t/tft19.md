@@ -11,7 +11,7 @@ Depois inclua a referência como link no texto onde desejar
 
 # Compositions
 
-## <a id="emo-slayers-a">Emo Slayers (A)</a>
+## <h2 id="emo-slayers-a">Emo Slayers (A)</h2>
 
 ==🟡AUGS: 1. ITEM > 2. ECO > 3. ECO==
 
