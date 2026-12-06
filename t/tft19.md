@@ -28,6 +28,12 @@
 | 5-1       | Roll until you hit 3-star carry and tank. Can go to 0g. Only greed gold if you are above ~60 HP       |
 | 5-2       | If you hit, you can level to 8. Otherwise stay 7. Holds true for every round for the rest of the game |
 
+|      |        |     |       | Amumu |      |       |
+| ---- | ------ | --- | ----- | ----- | ---- | ----- |
+|      |        |     |       |       |      | Garen |
+|      |        |     |       |       |      |       |
+| kayn | camile |     | yasuo | briar | yone | Viego |
+
 - Best to play this line from Viego opener with ideally an item augment, item encounter, or item slam so you can farm takedowns on him to scale his ability early
 - While Evenshroud on Garen with 3 real tank items on Amumu is ideal, it is almost impossible to itemize your champions if you do this. Instead, you can build Last Whisper and itemize Viego or Briar with it and aim to move to Yone late game.
 - While you can do the same transition from Amumu to Garen (put Evenshroud on Amumu, move to Garen once you have 3 real tank items), the issue with this is the line requires Amumu to be as tanky as possible so it is likely better to accept a suboptimal utility item on a carry rather than Amumu.
