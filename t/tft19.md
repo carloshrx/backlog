@@ -37,6 +37,12 @@ Depois inclua a referência como link no texto onde desejar
 | 5-1       | Roll until you hit 3-star carry and tank. Can go to 0g. Only greed gold if you are above ~60 HP       |
 | 5-2       | If you hit, you can level to 8. Otherwise stay 7. Holds true for every round for the rest of the game |
 
+Transition
+
+
+
+Final Board
+
 |      |        |     |       | Amumu |      |       |
 | ---- | ------ | --- | ----- | ----- | ---- | ----- |
 |      |        |     |       |       |      | Garen |
