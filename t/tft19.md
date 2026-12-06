@@ -11,7 +11,7 @@ Depois inclua a referência como link no texto onde desejar
 
 # Compositions
 
-## <a id="Emo Slayers (A)">Emo Slayers (A)</a>
+## <a id="emo-slayers-a">Emo Slayers (A)</a>
 
 ==🟡AUGS: 1. ITEM > 2. ECO > 3. ECO==
 
@@ -70,12 +70,12 @@ Final Board
 
 # Openings
 
-| Condition  | Unit                                                          | Composition                                                                                                                       |     |
-| ---------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | --- |
-|            |                                                               |                                                                                                                                   |     |
-|            |                                                               |                                                                                                                                   |     |
-|            |                                                               |                                                                                                                                   |     |
-| Orb or 1-4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | <a href="##Emo Slayers (A)">Emo Slayers (A)</a><br>Illbeats Draven ?<br>Trickshot Draven ?<br>Malzahar Reroll ?<br>Draven Viego ? |     |
+| Condition  | Unit                                                          | Composition                                                                                                                    |     |
+| ---------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | --- |
+|            |                                                               |                                                                                                                                |     |
+|            |                                                               |                                                                                                                                |     |
+|            |                                                               |                                                                                                                                |     |
+| Orb or 1-4 | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | <a href="#emo-slayers-a">Emo Slayers (A)</a><br>Illbeats Draven ?<br>Trickshot Draven ?<br>Malzahar Reroll ?<br>Draven Viego ? |     |
 
 # Traits
 
