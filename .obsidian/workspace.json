@@ -71,7 +71,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "anchor",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -99,7 +99,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 274.5
+    "width": 274.5,
+    "collapsed": true
   },
   "right": {
     "id": "05f75cc7266554db",
