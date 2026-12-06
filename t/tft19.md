@@ -76,21 +76,22 @@ Final Board
 
 Openers
 
-| Amumu  |                                                                                   |
-| ------ | --------------------------------------------------------------------------------- |
-| Ez     | Zeri Fast9                                                                        |
-| Kayn   | Classical Jhin                                                                    |
-| Kennen | Classical Jhin<br>Hes Eletric Kennen<br>Renata Bodyguards<br>Jax Seraphine Reroll |
-| Lilia  | Classical Jhin<br>Trickshot Draven                                                |
-|        |                                                                                   |
-|        |                                                                                   |
-|        |                                                                                   |
-|        |                                                                                   |
-|        |                                                                                   |
-|        |                                                                                   |
-|        |                                                                                   |
-|        |                                                                                   |
-| Zoe    |                                                                                   |
+| Amumu    |                                                                                                                   |
+| -------- | ----------------------------------------------------------------------------------------------------------------- |
+| Draven   | Draven Viego<br>Illbeats Draven<br>Trickshot Draven                                                               |
+| Elise    | Bite Marks Elise<br>Ionic Jazz<br>Ionic Spark                                                                     |
+| Ez       | Zeri Fast9                                                                                                        |
+| Kayn     | Classical Jhin                                                                                                    |
+| Kennen   | Classical Jhin<br>Hes Eletric Kennen<br>Renata Bodyguards<br>Jax Seraphine Reroll                                 |
+| Lilia    | Classical Jhin<br>Choreographer Ahri<br>Dancin Prancin Lilia<br>KDA Reroll<br>Malzahar Reroll<br>Trickshot Draven |
+|          |                                                                                                                   |
+|          |                                                                                                                   |
+|          |                                                                                                                   |
+|          |                                                                                                                   |
+|          |                                                                                                                   |
+| Olaf     | Olaf Crescendo                                                                                                    |
+| Renekton | Liguard on duty renekton                                                                                          |
+| Zoe      |                                                                                                                   |
 
 
 Augment
