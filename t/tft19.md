@@ -1,6 +1,7 @@
 # Activity
 
-- [ ] Openers Custom: filling all the comps; (im here)
+- [ ] Openers Custom: filling all the comps A tier from orb or 1-1:4; (im here)
+- [ ] Looking for S tier augs combination;
 # Anchor
 
 adicione o código antes do título ou envolvendo o título que deseja linkar
@@ -73,12 +74,12 @@ Final Board
 
 # Openings
 
-| Condition              | Unit                                                          | Composition                                                                                                                                                                                                 |     |
-| ---------------------- | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-|                        |                                                               |                                                                                                                                                                                                             |     |
-|                        |                                                               |                                                                                                                                                                                                             |     |
-|                        |                                                               |                                                                                                                                                                                                             |     |
-| Orb or 1-4<br>Champion | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | [Emo Slayers A](#Emo%20Slayers%20A)<br>[Illbeats Draven](#Illbeats%20Draven) ?<br>[Trickshot Draven](#Trickshot%20Draven) ?<br>[Malzahar Reroll](#Malzahar%20Reroll) ?<br>[Draven Viego](#Draven%20Viego) ? |     |
+| Condition                | Unit                                                          | Composition                                                                                                                                                                                                 |     |
+| ------------------------ | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+|                          |                                                               |                                                                                                                                                                                                             |     |
+|                          |                                                               |                                                                                                                                                                                                             |     |
+|                          |                                                               |                                                                                                                                                                                                             |     |
+| Orb or 1-1:4<br>Champion | Amumu C3<br>Draven C3<br>Draven C3<br>Malzahar C3<br>Viego C3 | [Emo Slayers A](#Emo%20Slayers%20A)<br>[Illbeats Draven](#Illbeats%20Draven) ?<br>[Trickshot Draven](#Trickshot%20Draven) ?<br>[Malzahar Reroll](#Malzahar%20Reroll) ?<br>[Draven Viego](#Draven%20Viego) ? |     |
 
 # Traits
 
