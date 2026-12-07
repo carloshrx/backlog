@@ -3,7 +3,7 @@
 - [ ] Openers Custom: filling all the comps A tier from orb or 1-1:4; (im here)
 - [ ] Looking for S tier augs combination;
 - [ ] Look for vertical comps like kda;
-- [ ] Look for priority table item
+- [ ] ==Look for priority table item==
 # Anchor
 
 adicione o código antes do título ou envolvendo o título que deseja linkar
