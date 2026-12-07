@@ -21,14 +21,14 @@ Depois inclua a referência como link no texto onde desejar
 
 ==🟡ITEMCORE: 1. IE or Lastwhisper > 2. Gargoyle > 3. Evenshroud==
 
-| Champion <br>(first to last) |                Default                |                      BIS                       |            Alt1            |                  Alt2                   |
-| :--------------------------: | :-----------------------------------: | :--------------------------------------------: | :------------------------: | :-------------------------------------: |
-|           Amumu★★★           |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        | Gargoyle + Warmg + Spirit  |  Crownguard + Gargoyle + Spirit/Warmg   |
-|           Viego★★★           | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak |        BT + IE + DD        | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
-|           Briar★★★           |        DD + BT + Sterak/Titan         |                       -                        |    BT + Sterak + Titan     |     Guinso + Titan + Sterak/BT/Hoj      |
-|             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        | Lastwhisper + Hoj + Sterak |                  -<br>                  |
-|            Garen             |                Sunfire                |                                                |                            |                                         |
-|        Slayer Emblem         |         Camille > Nidalee C5          |                                                |                            |                                         |
+| Champion <br>(first to last) |                Default                |                      BIS                       |              Alt1              |                  Alt2                   |
+| :--------------------------: | :-----------------------------------: | :--------------------------------------------: | :----------------------------: | :-------------------------------------: |
+|           Amumu★★★           |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        |   Gargoyle + Warmg + Spirit    |  Crownguard + Gargoyle + Spirit/Warmg   |
+|           Viego★★★           | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak | BT + IE + DD/Mangual/Sterak/GS | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
+|           Briar★★★           |        DD + BT + Sterak/Titan         |                       -                        |      BT + Sterak + Titan       |     Guinso + Titan + Sterak/BT/Hoj      |
+|             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        |   Lastwhisper + Hoj + Sterak   |                  -<br>                  |
+|            Garen             |                Sunfire                |                                                |                                |                                         |
+|        Slayer Emblem         |         Camille > Nidalee C5          |                                                |                                |                                         |
 
 | 2-1       | Level to 4 if strong                                                                                  |
 | --------- | ----------------------------------------------------------------------------------------------------- |
@@ -43,8 +43,9 @@ Depois inclua a referência como link no texto onde desejar
 
 Transition
 
-| lv4 | olaf  | gnar   | kayn | viego |       |      |       |
+|     | tank  |        |      |       |       |      |       |
 | --- | ----- | ------ | ---- | ----- | ----- | ---- | ----- |
+| lv4 | olaf  | gnar   | kayn | viego |       |      |       |
 | lv5 | amumu | camile | kayn | viego | briar |      |       |
 | lv6 | amumu | camile | kayn | viego | briar | kat  |       |
 | lv7 | amumu | camile | kayn | viego | briar | yone | yasuo |
