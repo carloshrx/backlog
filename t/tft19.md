@@ -97,9 +97,9 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
 # Ranked Match history
 
-| Date | comp              | position | etc |
-| ---- | ----------------- | -------- | --- |
-| 7/12 | Renata bodyguards | 3        |     |
+| Date | comp              | position | etc                 |
+| ---- | ----------------- | -------- | ------------------- |
+| 7/12 | Renata bodyguards | 3        | keep 2 stars 1 cost |
 
 # Openings
 
