@@ -24,5 +24,5 @@ https://meu.inss.gov.br/#/extrato-previdenciario?tk-categoria=Por%20Menu
 - [x] 202611-inss-boleto
 - [x] 202611-inss-comprovante
 15 de Dezembro
-- [x] 202612-inss-boleto
-- [x] 202612-inss-comprovante
+- [ ] 202612-inss-boleto
+- [ ] 202612-inss-comprovante
