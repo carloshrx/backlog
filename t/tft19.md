@@ -69,16 +69,16 @@ Final Board
 
 AUGS: ==🟠1. ITEM== > ==🔴2. ECO== > ==🔴3. ECO==
 
-ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Evenshroud==
+ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
-| Champion <br>(first to last) |                Default                |                      BIS                       |              Alt1              |                  Alt2                   |
-| :--------------------------: | :-----------------------------------: | :--------------------------------------------: | :----------------------------: | :-------------------------------------: |
-|           Amumu★★★           |  Gargoyle + Gargoyle + Spirit/Warmg   |                       -                        |   Gargoyle + Warmg + Spirit    |  Crownguard + Gargoyle + Spirit/Warmg   |
-|           Viego★★★           | Night + IE + Hoj/Mangual/DD/Sterak/BT | Silvermere (Artifact) + Blue + Night/IE/Sterak | BT + IE + DD/Mangual/Sterak/GS | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
-|           Briar★★★           |        DD + BT + Sterak/Titan         |                       -                        |      BT + Sterak + Titan       |     Guinso + Titan + Sterak/BT/Hoj      |
-|             Yone             | Lastwhisper + Titan + Sterak/Night/BT |                       -                        |   Lastwhisper + Hoj + Sterak   |                  -<br>                  |
-|            Garen             |                Sunfire                |                                                |                                |                                         |
-|        Slayer Emblem         |         Camille > Nidalee C5          |                                                |                                |                                         |
+| Champion <br>(first to last) |                      Default                       |                      BIS                       |              Alt1              |                  Alt2                   |
+| :--------------------------: | :------------------------------------------------: | :--------------------------------------------: | :----------------------------: | :-------------------------------------: |
+|           Viego★★★           |       Night + IE + Hoj/Mangual/DD/Sterak/BT        | Silvermere (Artifact) + Blue + Night/IE/Sterak | BT + IE + DD/Mangual/Sterak/GS | Hoj + IE + Sterak<br>Hoj + IE + Mangual |
+|          Draven★★★           |           IE + Lastwhisper + Blue/Shojin           |   Gold Collector (Artifact) + IE + Blue/Shoj   |    IE + Mangual + Blue/Shoj    |           IE + DD + Blue/Shoj           |
+|           Braum★★★           | Crownguard + Gargo + Warmog/Spirit/Heart/Protector |                       -                        |     Gargo + Gargo + Warmog     |     Guinso + Titan + Sterak/BT/Hoj      |
+|             Yone             |       Lastwhisper + Titan + Sterak/Night/BT        |                       -                        |   Lastwhisper + Hoj + Sterak   |                  -<br>                  |
+|            Garen             |                      Sunfire                       |                                                |                                |                                         |
+|        Slayer Emblem         |                Camille > Nidalee C5                |                                                |                                |                                         |
 ## Illbeats Draven
 
 ## Malzahar Reroll
