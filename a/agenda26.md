@@ -5,6 +5,7 @@
 |                                                    | [tfi](/t/tfi.md)                                 | [iptu](/i/iptu.md) (6 parcelas)            |
 |                                                    | [quarto](/q/quarto.md)                           | [saude-sae](/s/saude-sae.md)<br>           |
 |                                                    |                                                  | [admin-net](a/admin-fin/admin-net.md)      |
+|                                                    |                                                  | [admin-condominio](admin-condominio.md)    |
 
 ```dataviewjs
 const now = new Date();
