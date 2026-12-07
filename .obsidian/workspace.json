@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "t/tft19.md",
+                "file": "dailynote/2026-12-7º.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "tft19"
+              "title": "2026-12-7º"
             }
           },
           {
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "t/tft19.md",
+                "file": "dailynote/2026-12-7º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -244,9 +244,10 @@
   },
   "active": "47765ff23162e3bc",
   "lastOpenFiles": [
+    "t/tft19.md",
+    "dailynote/2026-12-7º.md",
     "r/roadmap-git.md",
     "i/investigar-proposito.md",
-    "t/tft19.md",
     "templates/template-common.md",
     "dailynote/2026-12-6º.md",
     "t/thelastflame.md",
@@ -269,7 +270,6 @@
     "dailynote/2026-11-25º.md",
     "dailynote/2026-11-24º.md",
     "a/agenda26.md",
-    "dailynote/2026-11-23º.md",
     "Pasted image 20261120231927.png",
     "a/admin-fin",
     "Pasted image 20261112193720.png",
