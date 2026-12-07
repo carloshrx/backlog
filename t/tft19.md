@@ -91,7 +91,7 @@ Openers
 
 | Amumu    | [Emo Slayers A-S](#Emo%20Slayers%20A-S)                                                                           |
 | -------- | ----------------------------------------------------------------------------------------------------------------- |
-| Draven   | Draven Viego<br>Illbeats Draven<br>Trickshot Draven                                                               |
+| Draven   | Illbeats Draven<br>Trickshot Draven                                                                               |
 | Elise    | Bite Marks Elise<br>Ionic Jazz<br>Ionic Spark                                                                     |
 | Ez       | Zeri Fast9                                                                                                        |
 | Kayn     | Classical Jhin                                                                                                    |
