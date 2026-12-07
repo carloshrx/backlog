@@ -85,6 +85,14 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
 ## Malzahar Reroll
 
+## Renata Bodyguards
+
+|        | Nasus | Ksante |     |     | Leona |       |
+| ------ | ----- | ------ | --- | --- | ----- | ----- |
+|        |       |        |     |     |       |       |
+| Jax    |       |        |     |     |       | Garen |
+| Renata |       |        |     |     |       |       |
+
 # Item table
 
 # Openings
