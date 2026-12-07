@@ -5,7 +5,7 @@ https://sal.rfb.gov.br/calculo-contribuicao/contribuintes-2
 NIS
 20320779461
 
-Salario 1621
+Salario R$1.621,00
 
 codigo 1163
 
