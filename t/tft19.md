@@ -101,6 +101,7 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 | ---- | ----------------- | -------- | -------------------------- |
 | 7/12 | Renata bodyguards | 3        | keep 2 stars 1 cost        |
 | 7/12 | Renata bodyguards | 4        | artifact managment problem |
+| 7/12 | Renata bodyguards | 2        |                            |
 
 # Openings
 
