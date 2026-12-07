@@ -19,11 +19,17 @@ Noite
 
 orçamento
 
-|     |     |
-| --- | --- |
-|     |     |
+manha
 
-| memantina 10mg 30c | R$65,12  |
-| ------------------ | -------- |
-| razapina 30mg 30c  | R$156,99 |
-|                    |          |
+|                       |          |
+| --------------------- | -------- |
+| urocran cranberry 30c | R$126,81 |
+
+noite
+
+| donepezila 10mg 30c | R$67,98  |
+| ------------------- | -------- |
+| memantina 10mg 30c  | R$65,12  |
+| razapina 30mg 30c   | R$156,99 |
+|                     |          |
+|                     |          |
