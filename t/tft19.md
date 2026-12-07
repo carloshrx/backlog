@@ -85,10 +85,7 @@ Openers
 | Kennen   | Classical Jhin<br>Hes Eletric Kennen<br>Renata Bodyguards<br>Jax Seraphine Reroll                                 |
 | Gnar     | Juggernaut Trickshots                                                                                             |
 | Lilia    | Classical Jhin<br>Choreographer Ahri<br>Dancin Prancin Lilia<br>KDA Reroll<br>Malzahar Reroll<br>Trickshot Draven |
-|          |                                                                                                                   |
-|          |                                                                                                                   |
-|          |                                                                                                                   |
-| Olaf     | Olaf Crescendo                                                                                                    |
+| Olaf     | Olaf Crescendo<br>Rock                                                                                            |
 | Renekton | Liguard on duty renekton                                                                                          |
 | Zoe      |                                                                                                                   |
 
