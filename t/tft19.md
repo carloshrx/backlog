@@ -67,6 +67,11 @@ Final Board
 
 ## Draven Viego
 
+AUGS: ==🟠1. ITEM== > ==🔴2. ECO== > ==🔴3. ECO==
+
+ITEMCORE: ==🟡1. IE or Lastwhisper== > 2. Gargoyle > 3. Evenshroud
+
+
 ## Illbeats Draven
 
 ## Malzahar Reroll
