@@ -148,19 +148,20 @@ tftflow sugestion ECO > ITEM > COMBAT
 
 # Ranked Match history
 
-| Date | comp              | position | etc                                                                                 |
-| ---- | ----------------- | -------- | ----------------------------------------------------------------------------------- |
-| 7/12 | Renata bodyguards | 3        | keep 2 stars 1 cost                                                                 |
-| 7/12 | Renata bodyguards | 4        | artifact managment problem                                                          |
-| 7/12 | Renata bodyguards | 2        |                                                                                     |
-| 7/12 | Renata bodyguards | 3        |                                                                                     |
-| 7/12 | Renata bodyguards | 2        | mundo2 bodyguard                                                                    |
-|      | Renata bodyguards | 6        | changing formation to tibbers<br>moving nasus                                       |
-|      | Renata bodyguards | 3        | better performance to 3s<br>need improving                                          |
-|      |                   | 7        |                                                                                     |
-|      |                   | 6        | need to fix tank 3 star and ==🔴item slamin==<br>options to flex tank 3 star 1 cost |
-|      |                   | 3        |                                                                                     |
-|      |                   | 4        |                                                                                     |
+| Date | comp              | position | etc                                                                                                                       |
+| ---- | ----------------- | -------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 7/12 | Renata bodyguards | 3        | keep 2 stars 1 cost                                                                                                       |
+| 7/12 | Renata bodyguards | 4        | artifact managment problem                                                                                                |
+| 7/12 | Renata bodyguards | 2        |                                                                                                                           |
+| 7/12 | Renata bodyguards | 3        |                                                                                                                           |
+| 7/12 | Renata bodyguards | 2        | mundo2 bodyguard                                                                                                          |
+|      | Renata bodyguards | 6        | changing formation to tibbers<br>moving nasus                                                                             |
+|      | Renata bodyguards | 3        | better performance to 3s<br>need improving                                                                                |
+|      |                   | 7        |                                                                                                                           |
+|      |                   | 6        | need to fix tank 3 star and ==🔴item slamin==<br>options to flex tank 3 star 1 cost                                       |
+|      |                   | 3        |                                                                                                                           |
+|      |                   | 4        |                                                                                                                           |
+|      |                   | 2        | seraphines outscales renata <br>(need to replicate build)<br>try to 3 star lilia or kennen to make<br>seraphine superstar |
 
 # Openings
 
