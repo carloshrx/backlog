@@ -101,4 +101,4 @@ Hold the line
 |      |                   | 4        |                                                                                                                           |
 |      |                   | 2        | how to ramp up a third dps fighter<br>to comp?<br>making bis table and individual mkd<br>for seraphin bodyguards          |
 |      |                   | 5        |                                                                                                                           |
-|      |                   | 5        |                                                                                                                           |
+|      |                   | 5        | hextech gunblade is not good<br>seraphine NEED mana source regen                                                          |
