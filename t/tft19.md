@@ -140,8 +140,10 @@ level 7 (final)
 | --------- | ------------------------------------------------------- | ----------------------- | --------------------------------- | ----------------------------------------------------- | ---------------------------------- | ------------------------------- |
 | Jax       | Shojin<br>Titan<br>BT                                   | Dawncore<br>BT<br>Titan | BT<br>Titan<br>Guinso/QSS/Arch    | Lichbane (artifact)<br>Shojin<br>Titan                | Wits (artifact)<br>Shojin<br>Titan | Talis (artifact)<br>BT<br>Titan |
 | Seraphine | Shojin<br>Void (tear+bow)<br>morelo (AP+belt)/RED       | Jewel<br>Void<br>Morelo | Blue<br>Void<br>Morelo/RED        | Void<br>Morelo                                        | -                                  | -                               |
-| Nasus     | Crown (AR+AP)<br>Spirit<br>Warmog/Protector/titan/Gargo | -                       | Sunfire<br>Ionic<br>Warmog/Spirit | Crown (AR+AP)<br>Gargo<br>Spirit/Protect/Warmog/Titan |                                    |                                 |
-|           |                                                         |                         |                                   |                                                       |                                    |                                 |
+| Nasus     | Crown (AR+AP)<br>Spirit<br>Warmog/Protector/titan/Gargo | -                       | Sunfire<br>Ionic<br>Warmog/Spirit | Crown (AR+AP)<br>Gargo<br>Spirit/Protect/Warmog/Titan | -                                  | -                               |
+| Ksante    | "                                                       | -                       | "                                 | "                                                     |                                    |                                 |
+| Kennen    | AP leftovers                                            |                         |                                   |                                                       |                                    |                                 |
+| Lilia     | AD leftovers                                            |                         |                                   |                                                       |                                    |                                 |
 
 ### Augment Priority
 
