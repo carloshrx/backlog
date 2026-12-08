@@ -87,11 +87,19 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
 ## Renata Bodyguards
 
-|        | Nasus | Ksante |     |     | Leona |       |
-| ------ | ----- | ------ | --- | --- | ----- | ----- |
-|        |       |        |     |     |       |       |
-| Jax    |       |        |     |     |       | Garen |
-| Renata |       |        |     |     |       |       |
+
+|     |     |
+| --- | --- |
+|     |     |
+
+
+Board nivel 7 (final)
+
+| Lilia | tibbers | Ksante | Leona | Nasus |     |        |
+| ----- | ------- | ------ | ----- | ----- | --- | ------ |
+|       |         |        |       |       |     |        |
+|       |         |        |       |       |     | Jax    |
+|       |         |        |       |       |     | Renata |
 
 # Item table
 
