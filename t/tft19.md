@@ -117,9 +117,12 @@ level 7 (final)
 ### Item Priority
 
 
-| CORE | Hextech Gunblade |
-| ---- | ---------------- |
-|      |                  |
+| Priority > |             1             |                    2                     |                 3                 |                 4                  |                  5                  |                                   |
+| :--------: | :-----------------------: | :--------------------------------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
+|    CORE    | Hextech Gunblade (Renata) | Radiant Blue (Renata)<br>RBlue+hext+arch | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
+|     BF     | Hextech Gunblade (Renata) |               Shojin (jax)               |             BT (jax)              |                                    |                                     |                                   |
+|    Bow     |        Titan (jax)        |              Titan (nasus)               |                                   |                                    |                                     |                                   |
+|   Gloves   |                           |                                          |                                   |                                    |                                     |                                   |
 
 
 # Item table
