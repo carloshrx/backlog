@@ -106,6 +106,7 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 | 7/12 | Renata bodyguards | 2        | mundo2 bodyguard                              |
 |      | Renata bodyguards | 6        | changing formation to tibbers<br>moving nasus |
 |      | Renata bodyguards | 3        | better performance to 3s<br>need improving    |
+|      |                   | 7        |                                               |
 
 # Openings
 
