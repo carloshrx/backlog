@@ -97,6 +97,8 @@ level 4
 |     |     |       |        |       |     |                  |
 |     |     |       |        |       |     | Renata/Seraphine |
 - need LILLIA or KENNEN 3-star for Seraphine;
+- seraphine can outscale renata in late game (need testing);
+- if you choose seraphine remember to 3s kennen or lilia with nasus, jax and seraphine;
 
 level 6
 
