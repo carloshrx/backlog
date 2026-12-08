@@ -155,7 +155,7 @@ level 7 (final)
 |      | Renata bodyguards | 3        | better performance to 3s<br>need improving                                          |
 |      |                   | 7        |                                                                                     |
 |      |                   | 6        | need to fix tank 3 star and ==🔴item slamin==<br>options to flex tank 3 star 1 cost |
-|      |                   |          |                                                                                     |
+|      |                   | 3        |                                                                                     |
 
 # Openings
 
