@@ -55,12 +55,12 @@ level 7 (final)
 
 tftflow sugestion ECO > ITEM > COMBAT
 
-| Combat                                               | Eco                                        | Item                                     |
-| ---------------------------------------------------- | ------------------------------------------ | ---------------------------------------- |
-| Armed and Generous (==Hextech gunblade==)            | Trade Sector (gold)<br>==reroll==          | Living Forge (prismatic)<br>==artifact== |
-| Ascension/Partial Ascension (gold)<br>==damage amp== | Prismatic Ticket (prismatic)<br>==reroll== | Portable Forge (gold)<br>==artifact==    |
-| Baron's Lair (prismatic)<br>==+4% adap/s==           | Team building<br>==duplicator==            | Latent Forge<br>==artifact==             |
-|                                                      | Heroic Grab Bag (gold)<br>==duplicator==   |                                          |
+| Eco                                        | Item                                     | Combat                                               |
+| ------------------------------------------ | ---------------------------------------- | ---------------------------------------------------- |
+| Trade Sector (gold)<br>==reroll==          | Living Forge (prismatic)<br>==artifact== | Armed and Generous (==Hextech gunblade==)            |
+| Prismatic Ticket (prismatic)<br>==reroll== | Portable Forge (gold)<br>==artifact==    | Ascension/Partial Ascension (gold)<br>==damage amp== |
+| Team building<br>==duplicator==            | Latent Forge<br>==artifact==             | Baron's Lair (prismatic)<br>==+4% adap/s==           |
+| Heroic Grab Bag (gold)<br>==duplicator==   |                                          |                                                      |
 
 # Item table
 
