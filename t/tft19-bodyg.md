@@ -100,3 +100,5 @@ Hold the line
 |      |                   | 2        | seraphines outscales renata <br>(need to replicate build)<br>try to 3 star lilia or kennen to make<br>seraphine superstar |
 |      |                   | 4        |                                                                                                                           |
 |      |                   | 2        | how to ramp up a third dps fighter<br>to comp?<br>making bis table and individual mkd<br>for seraphin bodyguards          |
+|      |                   | 5        |                                                                                                                           |
+|      |                   | 5        |                                                                                                                           |
