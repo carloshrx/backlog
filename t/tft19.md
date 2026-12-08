@@ -85,7 +85,7 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
 ## Malzahar Reroll
 
-## Renata Bodyguards
+## Seraphine Bodyguards
 
 ### Comp scalling
 
@@ -102,20 +102,20 @@ level 4
 
 level 6
 
-|     | kasante | lilia | kennen | Nasus |     |                  |
-| --- | ------- | ----- | ------ | ----- | --- | ---------------- |
-|     |         |       |        |       | Jax |                  |
-|     |         |       |        |       |     |                  |
-|     |         |       |        |       |     | Renata/Seraphine |
+|     | kasante | lilia | kennen | Nasus |     |           |
+| --- | ------- | ----- | ------ | ----- | --- | --------- |
+|     |         |       |        |       | Jax |           |
+|     |         |       |        |       |     |           |
+|     |         |       |        |       |     | Seraphine |
 
 
 level 7 (final)
 
-| Lilia | kennen | Ksante | Leona | Nasus |     |        |
-| ----- | ------ | ------ | ----- | ----- | --- | ------ |
-|       |        |        |       |       |     |        |
-|       |        |        |       |       |     | Jax    |
-|       |        |        |       |       |     | Renata |
+| Lilia | kennen | Ksante | Leona | Nasus |     |           |
+| ----- | ------ | ------ | ----- | ----- | --- | --------- |
+|       |        |        |       |       |     |           |
+|       |        |        |       |       |     | Jax       |
+|       |        |        |       |       |     | Seraphine |
 
 ### Item Priority
 
@@ -165,6 +165,7 @@ tftflow sugestion ECO > ITEM > COMBAT
 |      |                   | 4        |                                                                                                                           |
 |      |                   | 2        | seraphines outscales renata <br>(need to replicate build)<br>try to 3 star lilia or kennen to make<br>seraphine superstar |
 |      |                   | 4        |                                                                                                                           |
+|      |                   | 2        | how to ramp up a third dps fighter<br>to comp?<br>making bis table and individual mkd<br>for seraphin bodyguards          |
 
 # Openings
 

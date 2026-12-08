@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "t/tft19.md",
+                "file": "t/tft19-bodyg.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "tft19"
+              "title": "tft19-bodyg"
             }
           },
           {
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "t/tft19.md",
+                "file": "t/tft19-bodyg.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -244,8 +244,10 @@
   },
   "active": "47765ff23162e3bc",
   "lastOpenFiles": [
-    "dailynote/2026-12-8º.md",
     "t/tft19.md",
+    "t/tft19-bodyg.md",
+    "t/templater-date-momentjs.md",
+    "dailynote/2026-12-8º.md",
     "s/saude-dina-medicacao.md",
     "a/agenda26.md",
     "i/inss.md",
@@ -263,13 +265,11 @@
     "dailynote/2026-12-3º.md",
     "a/aniimo.md",
     "dailynote/2026-12-2º.md",
-    "t/templater-date-momentjs.md",
     "dailynote/2026-12-1º.md",
     "dailynote/2026-11-30º.md",
     "b/bancada.md",
     "x/x3.md",
     "dailynote/2026-11-29º.md",
-    "dailynote/2026-11-28º.md",
     "Pasted image 20261120231927.png",
     "a/admin-fin",
     "Pasted image 20261112193720.png",
