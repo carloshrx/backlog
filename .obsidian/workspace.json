@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "t/tft19.md",
+                "file": "t/tft19-bodyg.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "tft19"
+              "title": "tft19-bodyg"
             }
           },
           {
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "t/tft19.md",
+                "file": "t/tft19-bodyg.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -244,9 +244,9 @@
   },
   "active": "47765ff23162e3bc",
   "lastOpenFiles": [
-    "Pasted image 20261208180648.png",
-    "t/tft19-bodyg.md",
     "t/tft19.md",
+    "t/tft19-bodyg.md",
+    "Pasted image 20261208180648.png",
     "t/templater-date-momentjs.md",
     "dailynote/2026-12-8º.md",
     "s/saude-dina-medicacao.md",
@@ -280,7 +280,6 @@
     "Pasted image 20261111153101.png",
     "Pasted image 20261111152721.png",
     "Pasted image 20261111152450.png",
-    "Pasted image 20261111152426.png",
     "e/Sem título.canvas",
     "img",
     "img",
