@@ -120,30 +120,28 @@ level 7 (final)
 ### Item Priority
 
 
-| Priority > |  1  |  2  |                 3                 |                 4                  |                  5                  |                                   |
-| :--------: | :-: | :-: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
-|    CORE    |     |     | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
-|            |     |     |                                   |                                    |                                     |                                   |
+| Priority |    1     |         2          |                 3                 |                 4                  |                  5                  |                                   |
+| :------: | :------: | :----------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
+|          |   CORE   |    Shojin (jax)    | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
+|    1     |  B.F.F   |    Shojin (jax)    |             BT (jax)              |                                    |                                     |                                   |
+|    2     |   Bow    |    Titan (jax)     |           void (seraph)           |           Titan (nasus)            |           red (seraphine)           |                                   |
+|    3     |  gloves  |     QSS (jax)      |                                   |                                    |                                     |                                   |
+|    4     |    AP    | Morelo (Seraphine) |           Crown (Nasus)           |          archangel (jax)           |                                     |                                   |
+|    5     |   tear   |    shojin (jax)    |         void (seraphine)          |           Spirit (nasus)           |          blue (seraphine)           | archangel (jax)                   |
+|    6     |   belt   | morelo (seraphin)  |          Spirit (nasus)           |           warmog (nasus)           |           sunfire (nasus)           |                                   |
+|    7     |  armor   |    titan (jax)     |           crown (nasus)           |          sunfire (nasus)           |                                     |                                   |
+|    8     | negatron |      BT (jax)      |           ionic (nasus)           |                                    |                                     |                                   |
+|          |          |                    |                                   |                                    |                                     |                                   |
 ### BiS
 
-
-
-| Priority  | Default                                                 | BIS                     | Alt1                              | Alt2                                                  | Alt3                               | Alt4                            |
-| --------- | ------------------------------------------------------- | ----------------------- | --------------------------------- | ----------------------------------------------------- | ---------------------------------- | ------------------------------- |
-| Jax       | Shojin<br>Titan<br>BT                                   | Dawncore<br>BT<br>Titan | BT<br>Titan<br>Guinso/QSS/Arch    | Lichbane (artifact)<br>Shojin<br>Titan                | Wits (artifact)<br>Shojin<br>Titan | Talis (artifact)<br>BT<br>Titan |
-| Seraphine | Shojin<br>Void (tear+bow)<br>morelo (AP+belt)/RED       | Jewel<br>Void<br>Morelo | Blue<br>Void<br>Morelo/RED        | Void<br>Morelo                                        | -                                  | -                               |
-| Nasus     | Crown (AR+AP)<br>Spirit<br>Warmog/Protector/titan/Gargo | -                       | Sunfire<br>Ionic<br>Warmog/Spirit | Crown (AR+AP)<br>Gargo<br>Spirit/Protect/Warmog/Titan | -                                  | -                               |
-| Ksante    | "                                                       | -                       | "                                 | "                                                     |                                    |                                 |
-| Kennen    | AP leftovers                                            |                         |                                   |                                                       |                                    |                                 |
-| Lilia     | AD leftovers                                            |                         |                                   |                                                       |                                    |                                 |
+| Priority  | Default                                                 | BIS                                     | Alt1                              | Alt2                                                  | Alt3                                   | Alt4                                |
+| --------- | ------------------------------------------------------- | --------------------------------------- | --------------------------------- | ----------------------------------------------------- | -------------------------------------- | ----------------------------------- |
+| Jax       | Shojin<br>Titan<br>BT                                   | ==Dawncore (artifact)== <br>BT<br>Titan | BT<br>Titan<br>Guinso/QSS/Arch    | ==Lichbane (artifact)==<br>Shojin<br>Titan            | ==Wits (artifact)==<br>Shojin<br>Titan | ==Talis (artifact)==<br>BT<br>Titan |
+| Seraphine | Shojin<br>Void (tear+bow)<br>morelo (AP+belt)/RED       | ==Jewel (artifact)==<br>Void<br>Morelo  | Blue<br>Void<br>Morelo/RED        | Void<br>Morelo                                        | -                                      | -                                   |
+| Nasus     | Crown (AR+AP)<br>Spirit<br>Warmog/Protector/titan/Gargo | -                                       | Sunfire<br>Ionic<br>Warmog/Spirit | Crown (AR+AP)<br>Gargo<br>Spirit/Protect/Warmog/Titan | -                                      | -                                   |
+| Ksante    | "                                                       | -                                       | "                                 | "                                                     |                                        |                                     |
+| Kennen    | AP leftovers or modifiers<br>sunfire / ionic            |                                         |                                   |                                                       |                                        |                                     |
+| Lilia     | AD leftovers or modifiers<br>sunfire / ionic            |                                         |                                   |                                                       |                                        |                                     |
 
 ### Augment Priority
 
@@ -151,10 +149,21 @@ tftflow sugestion ECO > ITEM > COMBAT
 
 | Combat                                               | Eco                                        | Item                                     |
 | ---------------------------------------------------- | ------------------------------------------ | ---------------------------------------- |
+|                                                      | Champ Delivery                             |                                          |
+|                                                      | Feeling Lucky                              |                                          |
+|                                                      | Kick Start                                 |                                          |
+|                                                      | Patient is a virtue                        |                                          |
+|                                                      |                                            |                                          |
 | Armed and Generous (==Hextech gunblade==)            | Trade Sector (gold)<br>==reroll==          | Living Forge (prismatic)<br>==artifact== |
 | Ascension/Partial Ascension (gold)<br>==damage amp== | Prismatic Ticket (prismatic)<br>==reroll== | Portable Forge (gold)<br>==artifact==    |
 | Baron's Lair (prismatic)<br>==+4% adap/s==           | Team building<br>==duplicator==            | Latent Forge<br>==artifact==             |
-|                                                      | Heroic Grab Bag (gold)<br>==duplicator==   |                                          |
+| Boxin Lessons                                        | Heroic Grab Bag (gold)<br>==duplicator==   |                                          |
+| Hold the line                                        | Rolling for days                           |                                          |
+|                                                      | Advanced Loan                              |                                          |
+|                                                      | Capital gains                              |                                          |
+|                                                      | Trade Sector                               |                                          |
+|                                                      | Prismatic Ticket                           |                                          |
+|                                                      |                                            |                                          |
 
 # Item table
 
