@@ -132,6 +132,8 @@ level 7 (final)
 |   Negatron<br>(MR)    |         BT (jax)          |                                          |                                   |                                    |                                     |                                   |
 |         Tear          |       Blue (Renata)       |               Shojin (jax)               |           arch (Renata)           |           Spirit (nasus)           |              Hoj (jax)              |                                   |
 | Spatula<br>Frying pan |     KDA<br>Bodyguard      |                                          |                                   |                                    |                                     |                                   |
+### BiS
+
 
 ### Augment Priority
 
