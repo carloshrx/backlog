@@ -133,6 +133,8 @@ level 7 (final)
 
 ### Augment Priority
 
+tftflow sugestion ECO > ITEM > COMBAT
+
 | Combat                                               | Eco                                        | Item                                     |
 | ---------------------------------------------------- | ------------------------------------------ | ---------------------------------------- |
 | Armed and Generous (==Hextech gunblade==)            | Trade Sector (gold)<br>==reroll==          | Living Forge (prismatic)<br>==artifact== |
@@ -156,6 +158,7 @@ level 7 (final)
 |      |                   | 7        |                                                                                     |
 |      |                   | 6        | need to fix tank 3 star and ==🔴item slamin==<br>options to flex tank 3 star 1 cost |
 |      |                   | 3        |                                                                                     |
+|      |                   | 4        |                                                                                     |
 
 # Openings
 
