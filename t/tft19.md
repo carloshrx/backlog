@@ -91,19 +91,20 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
 level 4
 
-|     |     | Lilia | Kennen | Nasus |     |        |
-| --- | --- | ----- | ------ | ----- | --- | ------ |
-|     |     |       |        |       |     |        |
-|     |     |       |        |       |     |        |
-|     |     |       |        |       |     | Renata |
+|     |     | Lilia | Kennen | Nasus |     |                  |
+| --- | --- | ----- | ------ | ----- | --- | ---------------- |
+|     |     |       |        |       |     |                  |
+|     |     |       |        |       |     |                  |
+|     |     |       |        |       |     | Renata/Seraphine |
+- need LILLIA or KENNEN 3-star for Seraphine;
 
 level 6
 
-|     | kasante | lilia | tibbers/kennen | Nasus |     |        |
-| --- | ------- | ----- | -------------- | ----- | --- | ------ |
-|     |         |       |                |       | Jax |        |
-|     |         |       |                |       |     |        |
-|     |         |       |                |       |     | Renata |
+|     | kasante | lilia | tibbers/kennen | Nasus |     |                  |
+| --- | ------- | ----- | -------------- | ----- | --- | ---------------- |
+|     |         |       |                |       | Jax |                  |
+|     |         |       |                |       |     |                  |
+|     |         |       |                |       |     | Renata/Seraphine |
 
 
 level 7 (final)
@@ -132,6 +133,12 @@ level 7 (final)
 
 ### Augment Priority
 
+| Combat                                               | Eco                                        | Item                                     |
+| ---------------------------------------------------- | ------------------------------------------ | ---------------------------------------- |
+| Armed and Generous (==Hextech gunblade==)            | Trade Sector (gold)<br>==reroll==          | Living Forge (prismatic)<br>==artifact== |
+| Ascension/Partial Ascension (gold)<br>==damage amp== | Prismatic Ticket (prismatic)<br>==reroll== | Portable Forge (gold)<br>==artifact==    |
+| Baron's Lair (prismatic)<br>==+4% adap/s==           | Team building<br>==duplicator==            | Latent Forge<br>==artifact==             |
+|                                                      | Heroic Grab Bag (gold)<br>==duplicator==   |                                          |
 
 # Item table
 
