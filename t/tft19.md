@@ -102,20 +102,20 @@ level 4
 
 level 6
 
-|     | kasante | lilia | tibbers/kennen | Nasus |     |                  |
-| --- | ------- | ----- | -------------- | ----- | --- | ---------------- |
-|     |         |       |                |       | Jax |                  |
-|     |         |       |                |       |     |                  |
-|     |         |       |                |       |     | Renata/Seraphine |
+|     | kasante | lilia | kennen | Nasus |     |                  |
+| --- | ------- | ----- | ------ | ----- | --- | ---------------- |
+|     |         |       |        |       | Jax |                  |
+|     |         |       |        |       |     |                  |
+|     |         |       |        |       |     | Renata/Seraphine |
 
 
 level 7 (final)
 
-| Lilia | tibbers<br>/<br>kennen | Ksante | Leona | Nasus |     |        |
-| ----- | ---------------------- | ------ | ----- | ----- | --- | ------ |
-|       |                        |        |       |       |     |        |
-|       |                        |        |       |       |     | Jax    |
-|       |                        |        |       |       |     | Renata |
+| Lilia | kennen | Ksante | Leona | Nasus |     |        |
+| ----- | ------ | ------ | ----- | ----- | --- | ------ |
+|       |        |        |       |       |     |        |
+|       |        |        |       |       |     | Jax    |
+|       |        |        |       |       |     | Renata |
 
 ### Item Priority
 

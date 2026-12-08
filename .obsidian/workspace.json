@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dailynote/2026-12-8º.md",
+                "file": "t/tft19.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-8º"
+              "title": "tft19"
             }
           },
           {
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dailynote/2026-12-8º.md",
+                "file": "t/tft19.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -244,8 +244,8 @@
   },
   "active": "47765ff23162e3bc",
   "lastOpenFiles": [
-    "t/tft19.md",
     "dailynote/2026-12-8º.md",
+    "t/tft19.md",
     "s/saude-dina-medicacao.md",
     "a/agenda26.md",
     "i/inss.md",
