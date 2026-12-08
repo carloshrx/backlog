@@ -108,21 +108,25 @@ level 6
 
 level 7 (final)
 
-| Lilia | tibbers | Ksante | Leona | Nasus |     |        |
-| ----- | ------- | ------ | ----- | ----- | --- | ------ |
-|       |         |        |       |       |     |        |
-|       |         |        |       |       |     | Jax    |
-|       |         |        |       |       |     | Renata |
+| Lilia | tibbers<br>/<br>kennen | Ksante | Leona | Nasus |     |        |
+| ----- | ---------------------- | ------ | ----- | ----- | --- | ------ |
+|       |                        |        |       |       |     |        |
+|       |                        |        |       |       |     | Jax    |
+|       |                        |        |       |       |     | Renata |
 
 ### Item Priority
 
 
-| Priority > |             1             |                    2                     |                 3                 |                 4                  |                  5                  |                                   |
-| :--------: | :-----------------------: | :--------------------------------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
-|    CORE    | Hextech Gunblade (Renata) | Radiant Blue (Renata)<br>RBlue+hext+arch | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
-|     BF     | Hextech Gunblade (Renata) |               Shojin (jax)               |             BT (jax)              |                                    |                                     |                                   |
-|    Bow     |        Titan (jax)        |              Titan (nasus)               |                                   |                                    |                                     |                                   |
-|   Gloves   |                           |                                          |                                   |                                    |                                     |                                   |
+|      Priority >       |             1             |                    2                     |                 3                 |                 4                  |                  5                  |                                   |
+| :-------------------: | :-----------------------: | :--------------------------------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
+|         CORE          | Hextech Gunblade (Renata) | Radiant Blue (Renata)<br>RBlue+hext+arch | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
+|          BF           | Hextech Gunblade (Renata) |               Shojin (jax)               |             BT (jax)              |                                    |                                     |                                   |
+|          Bow          |        Titan (jax)        |              Titan (nasus)               |                                   |                                    |                                     |                                   |
+|        Gloves         |   Hoj<br>shojin+tit+hoj   |                  thief                   |                                   |                                    |                                     |                                   |
+|      Giant Belt       |      Spirit (nasus)       |              Warmog (Nasus)              |                                   |                                    |                                     |                                   |
+| Large Rod<br>(bastao) | Hextech Gunblade (Renata) |              arch (Renata)               |       crownguard<br>(nasus)       |                                    |                                     |                                   |
+|         Tear          |       Blue (Renata)       |               Shojin (jax)               |           arch (Renata)           |           Spirit (nasus)           |              Hoj (jax)              |                                   |
+|                       |                           |                                          |                                   |                                    |                                     |                                   |
 
 
 # Item table
