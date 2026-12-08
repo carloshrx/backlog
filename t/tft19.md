@@ -97,13 +97,15 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
 # Ranked Match history
 
-| Date | comp              | position | etc                        |
-| ---- | ----------------- | -------- | -------------------------- |
-| 7/12 | Renata bodyguards | 3        | keep 2 stars 1 cost        |
-| 7/12 | Renata bodyguards | 4        | artifact managment problem |
-| 7/12 | Renata bodyguards | 2        |                            |
-| 7/12 | Renata bodyguards | 3        |                            |
-| 7/12 | Renata bodyguards | 2        | mundo2 bodyguard           |
+| Date | comp              | position | etc                                           |
+| ---- | ----------------- | -------- | --------------------------------------------- |
+| 7/12 | Renata bodyguards | 3        | keep 2 stars 1 cost                           |
+| 7/12 | Renata bodyguards | 4        | artifact managment problem                    |
+| 7/12 | Renata bodyguards | 2        |                                               |
+| 7/12 | Renata bodyguards | 3        |                                               |
+| 7/12 | Renata bodyguards | 2        | mundo2 bodyguard                              |
+|      |                   | 6        | changing formation to tibbers<br>moving nasus |
+|      |                   |          |                                               |
 
 # Openings
 
