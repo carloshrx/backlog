@@ -87,19 +87,40 @@ ITEMCORE: ==🟡1. IE or Lastwhisper== > ==🟡2. Gargoyle== > ==🟡3. Warmog==
 
 ## Renata Bodyguards
 
+### Comp scalling
 
-|     |     |
-| --- | --- |
-|     |     |
+level 4
+
+|     |     | Lilia | Kennen | Nasus |     |        |
+| --- | --- | ----- | ------ | ----- | --- | ------ |
+|     |     |       |        |       |     |        |
+|     |     |       |        |       |     |        |
+|     |     |       |        |       |     | Renata |
+
+level 6
+
+|     | kasante | lilia | tibbers/kennen | Nasus |     |        |
+| --- | ------- | ----- | -------------- | ----- | --- | ------ |
+|     |         |       |                |       | Jax |        |
+|     |         |       |                |       |     |        |
+|     |         |       |                |       |     | Renata |
 
 
-Board nivel 7 (final)
+level 7 (final)
 
 | Lilia | tibbers | Ksante | Leona | Nasus |     |        |
 | ----- | ------- | ------ | ----- | ----- | --- | ------ |
 |       |         |        |       |       |     |        |
 |       |         |        |       |       |     | Jax    |
 |       |         |        |       |       |     | Renata |
+
+### Item Priority
+
+
+| CORE | Hextech Gunblade |
+| ---- | ---------------- |
+|      |                  |
+
 
 # Item table
 
