@@ -120,20 +120,27 @@ level 7 (final)
 ### Item Priority
 
 
-|      Priority >       |             1             |                    2                     |                 3                 |                 4                  |                  5                  |                                   |
-| :-------------------: | :-----------------------: | :--------------------------------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
-|         CORE          | Hextech Gunblade (Renata) | Radiant Blue (Renata)<br>RBlue+hext+arch | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
-|  Chain Vest (armor)   |    crownguard (nasus)     |               titan (jax)                |           titan (nasus)           |                                    |                                     |                                   |
-|          BF           | Hextech Gunblade (Renata) |               Shojin (jax)               |             BT (jax)              |                                    |                                     |                                   |
-|          Bow          |        Titan (jax)        |              Titan (nasus)               |                                   |                                    |                                     |                                   |
-|        Gloves         |   Hoj<br>shojin+tit+hoj   |                  thief                   |                                   |                                    |                                     |                                   |
-|      Giant Belt       |      Spirit (nasus)       |              Warmog (Nasus)              |                                   |                                    |                                     |                                   |
-| Large Rod<br>(bastao) | Hextech Gunblade (Renata) |              arch (Renata)               |       crownguard<br>(nasus)       |                                    |                                     |                                   |
-|   Negatron<br>(MR)    |         BT (jax)          |                                          |                                   |                                    |                                     |                                   |
-|         Tear          |       Blue (Renata)       |               Shojin (jax)               |           arch (Renata)           |           Spirit (nasus)           |              Hoj (jax)              |                                   |
-| Spatula<br>Frying pan |     KDA<br>Bodyguard      |                                          |                                   |                                    |                                     |                                   |
+| Priority > |  1  |  2  |                 3                 |                 4                  |                  5                  |                                   |
+| :--------: | :-: | :-: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
+|    CORE    |     |     | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
+|            |     |     |                                   |                                    |                                     |                                   |
 ### BiS
 
+
+
+| Priority  | Default                                           | BIS                     | Alt1                           | Alt2                                   | Alt3                               | Alt4                            |
+| --------- | ------------------------------------------------- | ----------------------- | ------------------------------ | -------------------------------------- | ---------------------------------- | ------------------------------- |
+| Jax       | Shojin<br>Titan<br>BT                             | Dawncore<br>BT<br>Titan | BT<br>Titan<br>Guinso/QSS/Arch | Lichbane (artifact)<br>Shojin<br>Titan | Wits (artifact)<br>Shojin<br>Titan | Talis (artifact)<br>BT<br>Titan |
+| Seraphine | Shojin<br>Void (tear+bow)<br>morelo (AP+belt)/RED | Jewel<br>Void<br>Morelo | Blue<br>Void<br>Morelo/RED     | Void<br>Morelo                         | -                                  | -                               |
+| Nasus     |                                                   |                         |                                |                                        |                                    |                                 |
 
 ### Augment Priority
 
