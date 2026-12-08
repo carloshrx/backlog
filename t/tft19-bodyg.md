@@ -61,19 +61,19 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 
 tftflow sugestion ECO > ITEM > COMBAT
 
-| Combat                                        | Eco                    | Item                     |
-| --------------------------------------------- | ---------------------- | ------------------------ |
-| Armed and Generous (Hextech gunblade)         | Advanced Loan          | Latent Forge             |
-| Ascension/Partial Ascension (gold) damage amp | Capital gains          | Living Forge (prismatic) |
-| Baron's Lair (prismatic) +4% ad, ap/s         | Champ Delivery         | Portable Forge (gold)    |
-| Boxin Lessons                                 | Feeling Lucky          |                          |
-| Hold the line (prismatic)                     | Heroic Grab Bag (gold) |                          |
-|                                               | Kick Start             |                          |
-|                                               | Patient is a virtue    |                          |
-|                                               | Prismatic Ticket       |                          |
-|                                               | Rolling for days       |                          |
-|                                               | Team building          |                          |
-|                                               | Trade Sector           |                          |
+| Eco (gold, duplicator) | Item (forge, artifact)   | Combat (power boost)                          |
+| ---------------------- | ------------------------ | --------------------------------------------- |
+| Advanced Loan          | Latent Forge             | Ascension/Partial Ascension (gold) damage amp |
+| Capital gains          | Living Forge (prismatic) | Baron's Lair (prismatic) +4% ad, ap/s         |
+| Champ Delivery         | Portable Forge (gold)    | Boxin Lessons                                 |
+| Feeling Lucky          |                          | Hold the line (prismatic)                     |
+| Heroic Grab Bag (gold) |                          |                                               |
+| Kick Start             |                          |                                               |
+| Patient is a virtue    |                          |                                               |
+| Prismatic Ticket       |                          |                                               |
+| Rolling for days       |                          |                                               |
+| Team building          |                          |                                               |
+| Trade Sector           |                          |                                               |
 
 Armed and Generous (Hextech gunblade)
 Ascension/Partial Ascension (gold) damage amp
