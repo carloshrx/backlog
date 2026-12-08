@@ -162,6 +162,7 @@ tftflow sugestion ECO > ITEM > COMBAT
 |      |                   | 3        |                                                                                                                           |
 |      |                   | 4        |                                                                                                                           |
 |      |                   | 2        | seraphines outscales renata <br>(need to replicate build)<br>try to 3 star lilia or kennen to make<br>seraphine superstar |
+|      |                   | 4        |                                                                                                                           |
 
 # Openings
 
