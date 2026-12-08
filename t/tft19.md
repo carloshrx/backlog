@@ -147,24 +147,25 @@ level 7 (final)
 
 tftflow sugestion ECO > ITEM > COMBAT
 
-| Combat                                               | Eco                                        | Item                                     |
-| ---------------------------------------------------- | ------------------------------------------ | ---------------------------------------- |
-|                                                      | Champ Delivery                             |                                          |
-|                                                      | Feeling Lucky                              |                                          |
-|                                                      | Kick Start                                 |                                          |
-|                                                      | Patient is a virtue                        |                                          |
-|                                                      |                                            |                                          |
-| Armed and Generous (==Hextech gunblade==)            | Trade Sector (gold)<br>==reroll==          | Living Forge (prismatic)<br>==artifact== |
-| Ascension/Partial Ascension (gold)<br>==damage amp== | Prismatic Ticket (prismatic)<br>==reroll== | Portable Forge (gold)<br>==artifact==    |
-| Baron's Lair (prismatic)<br>==+4% adap/s==           | Team building<br>==duplicator==            | Latent Forge<br>==artifact==             |
-| Boxin Lessons                                        | Heroic Grab Bag (gold)<br>==duplicator==   |                                          |
-| Hold the line                                        | Rolling for days                           |                                          |
-|                                                      | Advanced Loan                              |                                          |
-|                                                      | Capital gains                              |                                          |
-|                                                      | Trade Sector                               |                                          |
-|                                                      | Prismatic Ticket                           |                                          |
-|                                                      |                                            |                                          |
+| Combat                                        | Eco                    | Item                     |
+| --------------------------------------------- | ---------------------- | ------------------------ |
+| Armed and Generous (Hextech gunblade)         | Advanced Loan          | Latent Forge             |
+| Ascension/Partial Ascension (gold) damage amp | Capital gains          | Living Forge (prismatic) |
+| Baron's Lair (prismatic) +4% ad, ap/s         | Champ Delivery         | Portable Forge (gold)    |
+| Boxin Lessons                                 | Feeling Lucky          |                          |
+| Hold the line (prismatic)                     | Heroic Grab Bag (gold) |                          |
+|                                               | Kick Start             |                          |
+|                                               | Patient is a virtue    |                          |
+|                                               | Prismatic Ticket       |                          |
+|                                               | Rolling for days       |                          |
+|                                               | Team building          |                          |
+|                                               | Trade Sector           |                          |
 
+Armed and Generous (Hextech gunblade)
+Ascension/Partial Ascension (gold) damage amp
+Baron's Lair (prismatic) +4% ad, ap/s
+Boxin Lessons
+Hold the line
 # Item table
 
 # Ranked Match history
