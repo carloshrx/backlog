@@ -9,27 +9,26 @@ level 4
 |     |     |       |        |       |     |                  |
 |     |     |       |        |       |     |                  |
 |     |     |       |        |       |     | Renata/Seraphine |
-- need LILLIA or KENNEN 3-star for Seraphine;
-- seraphine can outscale renata in late game (need testing);
-- if you choose seraphine remember to 3s kennen or lilia with nasus, jax and seraphine;
+- use seraphine for unit transition item holder to renata 2 star
+- See 3 starring table
 
 level 6
 
-|     |     |       | Nasus   |        |     |           |
-| --- | --- | ----- | ------- | ------ | --- | --------- |
-|     |     |       |         |        |     |           |
-|     |     |       |         |        |     |           |
-|     |     | lilia | kasante | kennen | Jax | Seraphine |
+|     |     |       | Nasus   |        |     |                  |
+| --- | --- | ----- | ------- | ------ | --- | ---------------- |
+|     |     |       |         |        |     |                  |
+|     |     |       |         |        |     |                  |
+|     |     | lilia | kasante | kennen | Jax | Renata/Seraphine |
 
 
 level 7 (final)
 Voce pode preferir inverter para ficar longe do carry usando jax na esq
 
-| Lilia | kennen | Ksante | Leona | Nasus |     |           |
-| ----- | ------ | ------ | ----- | ----- | --- | --------- |
-|       |        |        |       |       |     |           |
-|       |        |        |       |       |     | Jax       |
-|       |        |        |       |       |     | Seraphine |
+| Lilia | kennen | Ksante | Leona | Nasus |     |                  |
+| ----- | ------ | ------ | ----- | ----- | --- | ---------------- |
+|       |        |        |       |       |     |                  |
+|       |        |        |       |       |     | Jax              |
+|       |        |        |       |       |     | Renata/Seraphine |
 
 ### Component Priority
 
@@ -56,12 +55,17 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 | Nasus  | Gargoyle        |
 | Nasus  | Spirit          |
 | Renata | morelo/Gunblade |
-use seraph for unit transition
-### Starring unit
+use seraph for unit transition item holder to renata 2 star
+### 3 Starring unit
 
-|     |     |
-| --- | --- |
-|     |     |
+| 1   | Nasus  |
+| --- | ------ |
+| 2   | Jax    |
+| 3   | Lilia  |
+| 4   | Ksante |
+| 5   | Leona  |
+| 6   | Kennen |
+| 7   | Renata |
 
 ### BiS
 
