@@ -106,7 +106,8 @@ Hold the line
 |      |                   | 8        | contested prismatic first                                                                                                 |
 |      |                   | 4        | need to find better position                                                                                              |
 |      |                   | ==1==    |                                                                                                                           |
+|      |                   | 8        | net crash                                                                                                                 |
 
 ## Disconnect
 
-Quarta 1h30 > 1h38tool
+Quarta 1h28 > 1h38tool
