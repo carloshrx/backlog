@@ -56,7 +56,7 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 | Nasus  | Gargoyle        |
 | Nasus  | Spirit          |
 | Renata | morelo/Gunblade |
-
+use seraph for unit transition
 ### Starring unit
 
 |     |     |
