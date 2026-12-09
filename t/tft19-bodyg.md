@@ -59,7 +59,7 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 
 ### Augment Priority
 
-tftflow sugestion ECO > ITEM > COMBAT
+tftflow sugestion ECO > ITEM > COMBAT (try TANK IMPROVEMENT)
 
 | Eco (gold, duplicator) | Item (forge, artifact)   | Combat (power boost)                          |
 | ---------------------- | ------------------------ | --------------------------------------------- |
