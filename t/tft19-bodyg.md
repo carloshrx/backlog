@@ -106,3 +106,7 @@ Hold the line
 |      |                   | 8        | contested prismatic first                                                                                                 |
 |      |                   | 4        | need to find better position                                                                                              |
 |      |                   | ==1==    |                                                                                                                           |
+
+## Disconnect
+
+Quarta 1h33 > 
