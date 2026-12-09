@@ -34,18 +34,18 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 ### Item Priority
 
 
-| Priority |    1     |         2          |                 3                 |                 4                  |                  5                  |                                   |
-| :------: | :------: | :----------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
-|          |   CORE   |    Shojin (jax)    | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
-|    1     |  B.F.F   |    Shojin (jax)    |             BT (jax)              |                                    |                                     |                                   |
-|    2     |   Bow    |    Titan (jax)     |           void (seraph)           |           Titan (nasus)            |           red (seraphine)           |                                   |
-|    3     |  gloves  |     QSS (jax)      |                                   |                                    |                                     |                                   |
-|    4     |    AP    | Morelo (Seraphine) |           Crown (Nasus)           |          archangel (jax)           |                                     |                                   |
-|    5     |   tear   |    shojin (jax)    |         void (seraphine)          |           Spirit (nasus)           |          blue (seraphine)           | archangel (jax)                   |
-|    6     |   belt   | morelo (seraphin)  |          Spirit (nasus)           |           warmog (nasus)           |           sunfire (nasus)           |                                   |
-|    7     |  armor   |    titan (jax)     |           crown (nasus)           |          sunfire (nasus)           |                                     |                                   |
-|    8     | negatron |      BT (jax)      |           ionic (nasus)           |                                    |                                     |                                   |
-|          |          |                    |                                   |                                    |                                     |                                   |
+| Priority |        1         |         2          |                 3                 |                 4                  |                  5                  |                                   |
+| :------: | :--------------: | :----------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
+|          |       CORE       |    Shojin (jax)    | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
+|    1     |  B.F.F ==JAX==   |    Shojin (jax)    |             BT (jax)              |                                    |                                     |                                   |
+|    2     |   Bow ==JAX==    |    Titan (jax)     |           void (seraph)           |           Titan (nasus)            |           red (seraphine)           |                                   |
+|    3     |  gloves ==JAX==  |     QSS (jax)      |                                   |                                    |                                     |                                   |
+|    4     |    AP ==SER==    | Morelo (Seraphine) |           Crown (Nasus)           |          archangel (jax)           |                                     |                                   |
+|    5     |   tear ==JAX==   |    shojin (jax)    |         void (seraphine)          |           Spirit (nasus)           |          blue (seraphine)           | archangel (jax)                   |
+|    6     |   belt ==SER==   | morelo (seraphin)  |          Spirit (nasus)           |           warmog (nasus)           |           sunfire (nasus)           |                                   |
+|    7     |  armor ==JAX==   |    titan (jax)     |           crown (nasus)           |          sunfire (nasus)           |                                     |                                   |
+|    8     | negatron ==JAX== |      BT (jax)      |           ionic (nasus)           |                                    |                                     |                                   |
+
 ### BiS
 
 | Priority  | Default                                                 | BIS                                     | Alt1                              | Alt2                                                  | Alt3                                   | Alt4                                |
