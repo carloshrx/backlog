@@ -59,7 +59,11 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 
 ### Augment Priority
 
-tftflow sugestion ECO > ITEM > COMBAT (try TANK IMPROVEMENT)
+tftflow sugestion ECONOMY > ITEM > COMBAT (try TANK IMPROVEMENT)
+
+1. ECONOMY: Recover gold lost for Seraphine unlock. Essential to stay with enough gold to 3 stars.
+2. ITEM: Comp is heavy item realiant on jax, seraph and nasus.
+3. COMBAT: Search for tank amplifiers.
 
 | Eco (gold, duplicator) | Item (forge, artifact)   | Combat (power boost)                          |
 | ---------------------- | ------------------------ | --------------------------------------------- |
