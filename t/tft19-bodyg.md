@@ -31,7 +31,7 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 |       |        |        |       |       |     | Jax       |
 |       |        |        |       |       |     | Seraphine |
 
-### Item Priority
+### Component Priority
 
 
 | Priority |        1         |         2          |                 3                 |                 4                  |                  5                  |                                   |
@@ -45,6 +45,12 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 |    6     |   belt ==SER==   | morelo (seraphin)  |          Spirit (nasus)           |           warmog (nasus)           |           sunfire (nasus)           |                                   |
 |    7     |  armor ==JAX==   |    titan (jax)     |           crown (nasus)           |          sunfire (nasus)           |                                     |                                   |
 |    8     | negatron ==JAX== |      BT (jax)      |           ionic (nasus)           |                                    |                                     |                                   |
+
+### Completed item prio
+
+|     |     |
+| --- | --- |
+|     |     |
 
 ### BiS
 
