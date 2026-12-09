@@ -48,14 +48,14 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 
 ### Unit + Item play rate
 
-| Jax    | Titan    |
-| ------ | -------- |
-| Jax    | Shojin   |
-| Jax    | BT       |
-| Nasus  | Warmog   |
-| Nasus  | Gargoyle |
-| Nasus  | Spirit   |
-| Seraph |          |
+| Jax    | Titan           |
+| ------ | --------------- |
+| Jax    | Shojin          |
+| Jax    | BT              |
+| Nasus  | Warmog          |
+| Nasus  | Gargoyle        |
+| Nasus  | Spirit          |
+| Renata | morelo/Gunblade |
 
 ### Starring unit
 
