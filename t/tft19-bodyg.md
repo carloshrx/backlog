@@ -24,12 +24,12 @@ level 6
 level 7 (final)
 Voce pode preferir inverter para ficar longe do carry usando jax na esq
 
-| Lilia | kennen | Ksante | Leona | Nasus |     |                  |
-| ----- | ------ | ------ | ----- | ----- | --- | ---------------- |
-|       |        |        |       |       |     |                  |
-|       |        |        |       |       |     | Jax              |
-|       |        |        |       |       |     | Renata/Seraphine |
-
+|     |     |     | Nasus |     |         |     |
+| --- | --- | --- | ----- | --- | ------- | --- |
+|     |     |     |       |     |         |     |
+|     |     |     |       |     |         |     |
+|     |     |     |       |     | Kasante | Jax |
+- use kasante to agro and tank targets for jax
 ### Component Priority
 
 
