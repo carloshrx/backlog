@@ -37,7 +37,7 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 | Priority |        1         |         2          |                 3                 |                 4                  |                  5                  |                                   |
 | :------: | :--------------: | :----------------: | :-------------------------------: | :--------------------------------: | :---------------------------------: | --------------------------------- |
 |          |       CORE       |    Shojin (jax)    | Wits End (jax)<br>Wits+shojin+tit | Lich Bane (jax)<br>Lich+Shojin+Tit | Dawncore (jax)<br>Dawncore+BT+titan | Talisman (jax)<br>talisman+BT+tit |
-|    1     |  B.F.F ==JAX==   |    Shojin (jax)    |             BT (jax)              |                                    |                                     |                                   |
+|    1     |    BF ==JAX==    |    Shojin (jax)    |             BT (jax)              |                                    |                                     |                                   |
 |    2     |   Bow ==JAX==    |    Titan (jax)     |           void (seraph)           |           Titan (nasus)            |           red (seraphine)           |                                   |
 |    3     |  gloves ==JAX==  |     QSS (jax)      |                                   |                                    |                                     |                                   |
 |    4     |    AP ==SER==    | Morelo (Seraphine) |           Crown (Nasus)           |          archangel (jax)           |                                     |                                   |
