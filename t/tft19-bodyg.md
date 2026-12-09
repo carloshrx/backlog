@@ -15,11 +15,11 @@ level 4
 
 level 6
 
-|     | kasante | lilia | kennen | Nasus |     |           |
-| --- | ------- | ----- | ------ | ----- | --- | --------- |
-|     |         |       |        |       | Jax |           |
-|     |         |       |        |       |     |           |
-|     |         |       |        |       |     | Seraphine |
+|     |     |       | Nasus   |        |     |           |
+| --- | --- | ----- | ------- | ------ | --- | --------- |
+|     |     |       |         |        |     |           |
+|     |     |       |         |        |     |           |
+|     |     | lilia | kasante | kennen | Jax | Seraphine |
 
 
 level 7 (final)
