@@ -109,4 +109,4 @@ Hold the line
 
 ## Disconnect
 
-Quarta 1h33 > 
+Quarta 1h30 > 1h38tool
