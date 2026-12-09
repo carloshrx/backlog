@@ -104,3 +104,4 @@ Hold the line
 |      |                   | 5        | hextech gunblade is NOT good<br>seraphine NEED mana source regen                                                          |
 |      |                   | 2        |                                                                                                                           |
 |      |                   | 8        | contested prismatic first                                                                                                 |
+|      |                   | 4        | need to find better position                                                                                              |
