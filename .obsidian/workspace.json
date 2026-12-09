@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "t/tft19-bodyg.md",
+                "file": "dailynote/2026-12-9º.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "tft19-bodyg"
+              "title": "2026-12-9º"
             }
           },
           {
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "t/tft19-bodyg.md",
+                "file": "dailynote/2026-12-9º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -238,13 +238,15 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
   "active": "47765ff23162e3bc",
   "lastOpenFiles": [
-    "t/tft19.md",
     "t/tft19-bodyg.md",
+    "dailynote/2026-12-9º.md",
+    "t/tft19.md",
     "Pasted image 20261208180648.png",
     "t/templater-date-momentjs.md",
     "dailynote/2026-12-8º.md",
