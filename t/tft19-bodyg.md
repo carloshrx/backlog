@@ -46,7 +46,18 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 |    7     |  armor ==JAX==   |    titan (jax)     |           crown (nasus)           |          sunfire (nasus)           |                                     |                                   |
 |    8     | negatron ==JAX== |      BT (jax)      |           ionic (nasus)           |                                    |                                     |                                   |
 
-### Completed item prio
+### Unit + Item play rate
+
+| Jax    | Titan    |
+| ------ | -------- |
+| Jax    | Shojin   |
+| Jax    | BT       |
+| Nasus  | Warmog   |
+| Nasus  | Gargoyle |
+| Nasus  | Spirit   |
+| Seraph |          |
+
+### Starring unit
 
 |     |     |
 | --- | --- |
