@@ -56,7 +56,8 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 | Nasus   | Spirit          |
 | Renata  | morelo/Gunblade |
 | Kasante | gloves+gloves   |
-use seraph for unit transition item holder to renata 2 star
+use seraphine for unit transition item holder to renata 2 star
+use seraphine to farm lilia 3s
 ### 3 Starring unit
 
 | 1   | Nasus                                                        |
