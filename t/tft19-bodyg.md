@@ -58,14 +58,14 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 use seraph for unit transition item holder to renata 2 star
 ### 3 Starring unit
 
-| 1   | Nasus  |
-| --- | ------ |
-| 2   | Jax    |
-| 3   | Lilia  |
-| 4   | Ksante |
-| 5   | Leona  |
-| 6   | Kennen |
-| 7   | Renata |
+| 1   | Nasus                                                        |
+| --- | ------------------------------------------------------------ |
+| 2   | Jax                                                          |
+| 3   | Lilia<br>Lilia can heal and be the main tank over kasante cc |
+| 4   | Ksante                                                       |
+| 5   | Leona                                                        |
+| 6   | Kennen                                                       |
+| 7   | Renata                                                       |
 
 ### BiS
 
