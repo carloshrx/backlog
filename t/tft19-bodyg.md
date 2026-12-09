@@ -47,14 +47,15 @@ Voce pode preferir inverter para ficar longe do carry usando jax na esq
 
 ### Unit + Item play rate
 
-| Jax    | Titan           |
-| ------ | --------------- |
-| Jax    | Shojin          |
-| Jax    | BT              |
-| Nasus  | Warmog          |
-| Nasus  | Gargoyle        |
-| Nasus  | Spirit          |
-| Renata | morelo/Gunblade |
+| Jax     | Titan           |
+| ------- | --------------- |
+| Jax     | Shojin          |
+| Jax     | BT              |
+| Nasus   | Warmog          |
+| Nasus   | Gargoyle        |
+| Nasus   | Spirit          |
+| Renata  | morelo/Gunblade |
+| Kasante | gloves+gloves   |
 use seraph for unit transition item holder to renata 2 star
 ### 3 Starring unit
 
