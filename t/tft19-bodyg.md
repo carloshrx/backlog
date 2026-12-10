@@ -84,6 +84,10 @@ use seraphine to farm lilia 3s
 
 tftflow sugestion ECONOMY > ITEM > COMBAT (try TANK IMPROVEMENT)
 
+TRÊS APRIMORAMENTOS DE STATUS DA EQUIPE ESTA SE MOSTRANDO SUPERIOR 
+APRIMORAMENTO DE TANK ESTA SE MOSTRANDO SUPERIOR
+VI aumenta o cap do jax
+
 1. ECONOMY: Recover gold lost for Seraphine unlock. Essential to stay with enough gold to 3 stars.
 2. ITEM: Comp is heavy item realiant on jax, seraph and nasus.
 3. COMBAT: Search for tank amplifiers.
@@ -134,6 +138,7 @@ Hold the line
 |      |                   | 4        | need to find better position                                                                                              |
 |      |                   | ==1==    |                                                                                                                           |
 |      |                   | 8        | net crash                                                                                                                 |
+|      |                   | 1        |                                                                                                                           |
 
 ## Disconnect
 
