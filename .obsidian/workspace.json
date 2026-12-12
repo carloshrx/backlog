@@ -38,6 +38,18 @@
             }
           },
           {
+            "id": "2b4a70c85249793c",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "t/tft19-jax.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "tft19-jax"
+            }
+          },
+          {
             "id": "b2c7832fb0b2e0a7",
             "type": "leaf",
             "state": {
@@ -52,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -117,7 +129,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dailynote/2026-12-11º.md",
+                "file": "t/tft19-jax.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -238,13 +250,15 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "47765ff23162e3bc",
+  "active": "2b4a70c85249793c",
   "lastOpenFiles": [
-    "dailynote/2026-12-10º.md",
     "dailynote/2026-12-11º.md",
+    "t/tft19-jax.md",
+    "dailynote/2026-12-10º.md",
     "t/tft19-bodyg.md",
     "dailynote/2026-12-9º.md",
     "t/tft19.md",
@@ -269,7 +283,6 @@
     "a/aniimo.md",
     "dailynote/2026-12-2º.md",
     "dailynote/2026-12-1º.md",
-    "dailynote/2026-11-30º.md",
     "Pasted image 20261120231927.png",
     "a/admin-fin",
     "Pasted image 20261112193720.png",
