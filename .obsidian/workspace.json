@@ -41,12 +41,12 @@
             "id": "2b4a70c85249793c",
             "type": "leaf",
             "state": {
-              "type": "excalidraw-loading",
+              "type": "excalidraw",
               "state": {
                 "file": "t/tft19-jax.md"
               },
-              "icon": "lucide-file",
-              "title": "Loading Excalidraw... tft19-jax"
+              "icon": "excalidraw-icon",
+              "title": "tft19-jax"
             }
           },
           {
@@ -250,11 +250,14 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
   "active": "2b4a70c85249793c",
   "lastOpenFiles": [
+    "dailynote/2026-12-12º.md",
+    "t/tft19-jax.md",
     "Pasted Image 20261212022257_506.png",
     "Pasted Image 20261212022228_063.png",
     "Pasted Image 20261212021952_199.png",
@@ -265,10 +268,8 @@
     "Pasted Image 20261212021522_236.png",
     "Pasted Image 20261212021429_569.png",
     "Pasted Image 20261212021324_014.png",
-    "Pasted Image 20261212021306_536.png",
     "dailynote/2026-12-11º.md",
     "t/tft19-bodyg.md",
-    "t/tft19-jax.md",
     "dailynote/2026-12-10º.md",
     "dailynote/2026-12-9º.md",
     "t/tft19.md",
