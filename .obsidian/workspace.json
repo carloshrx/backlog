@@ -41,12 +41,14 @@
             "id": "2b4a70c85249793c",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "t/tft19-jax.md"
+                "file": "dailynote/2026-12-11º.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "tft19-jax"
+              "icon": "lucide-file",
+              "title": "2026-12-11º"
             }
           },
           {
@@ -129,7 +131,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "t/tft19-jax.md",
+                "file": "dailynote/2026-12-11º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -256,12 +258,12 @@
   },
   "active": "2b4a70c85249793c",
   "lastOpenFiles": [
+    "t/tft19-bodyg.md",
+    "t/tft19-jax.md",
     "Pasted Image 20261211231019_546.png",
     "Pasted Image 20261211230750_225.png",
     "dailynote/2026-12-11º.md",
-    "t/tft19-jax.md",
     "dailynote/2026-12-10º.md",
-    "t/tft19-bodyg.md",
     "dailynote/2026-12-9º.md",
     "t/tft19.md",
     "Pasted image 20261208180648.png",
@@ -292,7 +294,6 @@
     "Pasted image 20261112170741.png",
     "Pasted image 20261111153514.png",
     "Pasted image 20261111153101.png",
-    "Pasted image 20261111152721.png",
     "e/Sem título.canvas",
     "img",
     "img",
