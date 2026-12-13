@@ -103,7 +103,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "t/tft19-jax.md",
+                "file": "dailynote/2026-12-12º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -224,8 +224,7 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-excalidraw-plugin:Create new drawing": false
+      "templater-obsidian:Templater": false
     }
   },
   "active": "06071423286f404a",
