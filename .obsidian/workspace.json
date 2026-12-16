@@ -29,16 +29,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dailynote/2026-12-16º.md",
+                "file": "g/guildrun.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-16º"
+              "title": "guildrun"
+            }
+          },
+          {
+            "id": "b53cf36fb558f1d9",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "g/guildrun-planner.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "guildrun-planner"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -103,7 +115,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dailynote/2026-12-16º.md",
+                "file": "g/guildrun-planner.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -228,9 +240,12 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "47765ff23162e3bc",
+  "active": "b53cf36fb558f1d9",
   "lastOpenFiles": [
+    "Pasted Image 20261216134942_429.png",
+    "Pasted Image 20261216134915_782.png",
     "g/guildrun.md",
+    "g/guildrun-planner.md",
     "dailynote/2026-12-16º.md",
     "dailynote/2026-12-15º.md",
     "dailynote/2026-12-14º.md",
@@ -257,15 +272,12 @@
     "Pasted Image 20261212151425_908.png",
     "Pasted Image 20261212151355_871.png",
     "Pasted Image 20261212022257_506.png",
-    "Pasted Image 20261212022228_063.png",
     "t/tft19-bodyg.md",
     "t/tft19.md",
     "t/templater-date-momentjs.md",
     "s/saude-dina-medicacao.md",
     "a/agenda26.md",
     "i/inss.md",
-    "n/nio.md",
-    "a/admin-fin/admin-condominio.md",
     "a/admin-fin",
     "e/Sem título.canvas",
     "img",
