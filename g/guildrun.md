@@ -21,3 +21,7 @@ Aria Mago
 # Temple
 
 Funke
+
+# Late Game Scalling
+
+Ratna
