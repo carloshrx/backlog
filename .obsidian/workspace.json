@@ -41,12 +41,12 @@
             "id": "b53cf36fb558f1d9",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "excalidraw-loading",
               "state": {
                 "file": "g/guildrun-planner.md"
               },
-              "icon": "excalidraw-icon",
-              "title": "guildrun-planner"
+              "icon": "lucide-file",
+              "title": "Loading Excalidraw... guildrun-planner"
             }
           }
         ],
@@ -236,8 +236,7 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-excalidraw-plugin:Create new drawing": false
+      "templater-obsidian:Templater": false
     }
   },
   "active": "b53cf36fb558f1d9",
