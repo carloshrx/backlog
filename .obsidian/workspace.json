@@ -41,12 +41,14 @@
             "id": "b53cf36fb558f1d9",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "g/guildrun-planner.md"
+                "file": "dailynote/2026-12-17º.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "guildrun-planner"
+              "icon": "lucide-file",
+              "title": "2026-12-17º"
             }
           }
         ],
@@ -115,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "g/guildrun-planner.md",
+                "file": "dailynote/2026-12-17º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -236,12 +238,12 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-excalidraw-plugin:Create new drawing": false
+      "templater-obsidian:Templater": false
     }
   },
   "active": "b53cf36fb558f1d9",
   "lastOpenFiles": [
+    "g/guildrun-planner.md",
     "Pasted Image 20261217125816_346.png",
     "Pasted Image 20261217125804_508.png",
     "Pasted Image 20261217111147_653.png",
@@ -253,8 +255,6 @@
     "Pasted Image 20261217103036_772.png",
     "Pasted Image 20261217103019_754.png",
     "dailynote/2026-12-17º.md",
-    "g/guildrun-planner.md",
-    "Pasted Image 20261216171504_254.png",
     "g/guildrun.md",
     "dailynote/2026-12-16º.md",
     "dailynote/2026-12-15º.md",
