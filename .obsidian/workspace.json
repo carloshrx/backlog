@@ -41,12 +41,14 @@
             "id": "b53cf36fb558f1d9",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "g/guildrun-planner.md"
+                "file": "dailynote/2026-12-17º.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "guildrun-planner"
+              "icon": "lucide-file",
+              "title": "2026-12-17º"
             }
           }
         ],
@@ -115,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "g/guildrun-planner.md",
+                "file": "dailynote/2026-12-17º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -236,8 +238,7 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-excalidraw-plugin:Create new drawing": false
+      "templater-obsidian:Templater": false
     }
   },
   "active": "b53cf36fb558f1d9",
