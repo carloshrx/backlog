@@ -41,12 +41,12 @@
             "id": "b53cf36fb558f1d9",
             "type": "leaf",
             "state": {
-              "type": "excalidraw-loading",
+              "type": "excalidraw",
               "state": {
                 "file": "g/guildrun-planner.md"
               },
-              "icon": "lucide-file",
-              "title": "Loading Excalidraw... guildrun-planner"
+              "icon": "excalidraw-icon",
+              "title": "guildrun-planner"
             }
           }
         ],
@@ -236,11 +236,14 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
   "active": "b53cf36fb558f1d9",
   "lastOpenFiles": [
+    "dailynote/2026-12-17º.md",
+    "g/guildrun-planner.md",
     "Pasted Image 20261216171504_254.png",
     "Pasted Image 20261216162929_959.png",
     "Pasted Image 20261216135920_367.png",
@@ -252,7 +255,6 @@
     "Pasted Image 20261216134942_429.png",
     "Pasted Image 20261216134915_782.png",
     "g/guildrun.md",
-    "g/guildrun-planner.md",
     "dailynote/2026-12-16º.md",
     "dailynote/2026-12-15º.md",
     "dailynote/2026-12-14º.md",
@@ -270,7 +272,6 @@
     "dailynote/2026-11-30º.md",
     "r/roadmap-git.md",
     "t/tft19-jax.md",
-    "Pasted Image 20261212151950_099.png",
     "t/tft19-bodyg.md",
     "t/tft19.md",
     "t/templater-date-momentjs.md",
