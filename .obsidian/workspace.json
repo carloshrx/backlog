@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dailynote/2026-12-17º.md",
+                "file": "m/meliuz.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-17º"
+              "title": "meliuz"
             }
           }
         ],
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dailynote/2026-12-17º.md",
+                "file": "m/meliuz.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -238,17 +238,19 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
   "active": "b53cf36fb558f1d9",
   "lastOpenFiles": [
+    "dailynote/2026-12-17º.md",
+    "m/meliuz.md",
     "Pasted Image 20261217174429_909.png",
     "Pasted Image 20261217162721_851.png",
     "Pasted Image 20261217162553_370.png",
     "Pasted Image 20261217155016_500.png",
     "g/guildrun.md",
-    "dailynote/2026-12-17º.md",
     "g/guildrun-planner.md",
     "Pasted Image 20261217125816_346.png",
     "Pasted Image 20261217125804_508.png",
@@ -256,7 +258,6 @@
     "Pasted Image 20261217111133_616.png",
     "Pasted Image 20261217103424_697.png",
     "Pasted Image 20261217103356_207.png",
-    "Pasted Image 20261217103149_939.png",
     "dailynote/2026-12-16º.md",
     "dailynote/2026-12-15º.md",
     "dailynote/2026-12-14º.md",
