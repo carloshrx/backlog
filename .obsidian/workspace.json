@@ -41,12 +41,10 @@
             "id": "b53cf36fb558f1d9",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "g/guildrun-planner.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "guildrun-planner"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
             }
           }
         ],
@@ -240,7 +238,7 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "b53cf36fb558f1d9",
+  "active": "06071423286f404a",
   "lastOpenFiles": [
     "Pasted Image 20261218004709_805.png",
     "Pasted Image 20261218003353_440.png",
