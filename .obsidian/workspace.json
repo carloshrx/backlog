@@ -41,14 +41,12 @@
             "id": "b53cf36fb558f1d9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "m/meliuz.md",
-                "mode": "source",
-                "source": false
+                "file": "g/guildrun-planner.md"
               },
-              "icon": "lucide-file",
-              "title": "meliuz"
+              "icon": "excalidraw-icon",
+              "title": "guildrun-planner"
             }
           }
         ],
@@ -117,7 +115,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "m/meliuz.md",
+                "file": "g/guildrun-planner.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -244,13 +242,14 @@
   },
   "active": "b53cf36fb558f1d9",
   "lastOpenFiles": [
-    "dailynote/2026-12-17º.md",
+    "Pasted Image 20261218003353_440.png",
+    "g/guildrun.md",
     "m/meliuz.md",
+    "dailynote/2026-12-17º.md",
     "Pasted Image 20261217174429_909.png",
     "Pasted Image 20261217162721_851.png",
     "Pasted Image 20261217162553_370.png",
     "Pasted Image 20261217155016_500.png",
-    "g/guildrun.md",
     "g/guildrun-planner.md",
     "Pasted Image 20261217125816_346.png",
     "Pasted Image 20261217125804_508.png",
@@ -279,7 +278,6 @@
     "t/tft19.md",
     "t/templater-date-momentjs.md",
     "s/saude-dina-medicacao.md",
-    "a/agenda26.md",
     "a/admin-fin",
     "e/Sem título.canvas",
     "img",
