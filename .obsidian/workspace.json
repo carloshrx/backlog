@@ -22,21 +22,8 @@
               "icon": "lucide-file",
               "title": "investigar-proposito"
             }
-          },
-          {
-            "id": "47765ff23162e3bc",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "g/guildrun-planner.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "guildrun-planner"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -226,7 +213,7 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "47765ff23162e3bc",
+  "active": "06071423286f404a",
   "lastOpenFiles": [
     "g/guildrun-planner.md",
     "Pasted Image 20261216135920_367.png",
