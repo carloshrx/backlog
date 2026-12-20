@@ -55,3 +55,7 @@ Básico >
 Entrar com a hora certa >
 Pressionar ==🔵Sinc agora== >
 ==🔴Salvar==
+
+# Logoff
+
+admin123
