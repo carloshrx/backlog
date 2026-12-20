@@ -46,3 +46,12 @@ digite email e senha
 email padrão
 senha 
 @INTELBRAS padrão senha antiga a****ki
+
+# Sincronizar hora
+
+Configurações (ultimo item linha 2 de menus) >
+Básico >
+- [x] Sinc hora >
+Entrar com a hora certa >
+Pressionar ==🔵Sinc agora== >
+==🔴Salvar==
