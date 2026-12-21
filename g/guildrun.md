@@ -11,3 +11,4 @@ Carries
 | --------------- | ------- |
 | Yuna (beladona) | capa    |
 | Logan           |         |
+| funk            |         |
