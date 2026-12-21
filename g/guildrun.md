@@ -7,6 +7,7 @@ Tank
 
 Carries
 
-| Dragomir | Capa x3 |
-| -------- | ------- |
-|          |         |
+| Dragomir        | Capa x3 |
+| --------------- | ------- |
+| Yuna (beladona) | capa    |
+| Logan           |         |
