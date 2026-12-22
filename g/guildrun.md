@@ -17,4 +17,7 @@ tank + Sentinel + carry
 skorn/rowan + rayna/kai + dragomir
 skorn/rowan + rayna/kai + hoyong
 
-Skorn: Armor + Status Multiplier itens
+bises
+Skorn: Armor + Status Multiplier itens (ice or poison) + Status multiplier item (ice or poison)
+Logan: capuz de ladino + grande machado de guerreiro + grande machado de guerreiro 
+
