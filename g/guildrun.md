@@ -25,8 +25,7 @@ Logan: capuz de ladino + grande machado de guerreiro + grande machado de guerrei
 
 Tank
 Niklas/Rowen (flex) or Rayna: consume the item to reach 500 def milestone. You can use Rowen as Flex.
-- Acumulador (because tank class and +30 def) > 
-
+- Acumulador (because tank class and +30 def)
 DPS
 Irini/Nyx (flex)
 Ratna
@@ -35,5 +34,20 @@ Ratna
 Frost Source: Sal (s+) > Karsu > Gustav
 Karsu: Geladura > Penalização de Velocidade 
 Healing: Grave
+
+
+| Niklas            | Karsu                     | Nyx                  | Grace                |
+| ----------------- | ------------------------- | -------------------- | -------------------- |
+| Pancada valiosa   | Geladura                  | Centelha             | Radiante/Benevolente |
+| Vitalidade Brutal | Penalização de Velocidade | Impulso de Renovação | Conduta de Sorte     |
+bises
+
+| Niklas   | Karsu/Sal  | Nyx                          | Grace |
+| -------- | ---------- | ---------------------------- | ----- |
+| Armor(!) | Vampirismo | Vampirismo/Códice do Lutador |       |
+|          | Iniciativa | Iniciativa                   |       |
+|          | Iniciativa | Iniciativa                   |       |
+Softcap 300. Hardcap 500.
+
 
 ![](Pasted%20image%2020261221233611.png)
