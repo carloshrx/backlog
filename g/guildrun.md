@@ -33,7 +33,7 @@ Ratna
 - Magnanima to farm kills faster
 - 
 Frost Source: Sal (s+) > Karsu > Gustav
-
+Karsu: Geladura > Penalização de Velocidade 
 Healing: Grave
 
 ![](Pasted%20image%2020261221233611.png)
