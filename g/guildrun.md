@@ -29,7 +29,9 @@ Niklas/Rowen (flex): consume the item to reach 500 def milestone. You can use Ro
 
 DPS
 Irini/Nyx (flex) or Ratna
-
+Ratna
+- Magnanima to farm kills faster
+- 
 Frost Source: Sal (s+) > Karsu > Gustav
 
 Healing: Grave
