@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "g/guildrun.md",
+                "file": "dailynote/2026-12-22º.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "guildrun"
+              "title": "2026-12-22º"
             }
           }
         ],
@@ -103,7 +103,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "g/guildrun.md",
+                "file": "dailynote/2026-12-22º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -230,9 +230,12 @@
   },
   "active": "aeb7f6641b4bfff1",
   "lastOpenFiles": [
+    "g/guildrun.md",
+    "dailynote/2026-12-22º.md",
+    "Screenshot_2.png",
+    "Screenshot_1.png",
     "Pasted image 20261221233611.png",
     "dailynote/2026-12-21º.md",
-    "g/guildrun.md",
     "s/saude-dina-medicacao.md",
     "a/agenda26.md",
     "i/intelbras-cam.md",
@@ -247,12 +250,8 @@
     "Pasted Image 20261216135617_828.png",
     "Pasted Image 20261216135758_723.png",
     "Pasted Image 20261216162929_959.png",
-    "Pasted Image 20261216171504_254.png",
-    "Pasted Image 20261217174429_909.png",
-    "Pasted Image 20261217162721_851.png",
     "m/meliuz.md",
     "dailynote/2026-12-18º.md",
-    "g/guildrun.md",
     "dailynote/2026-12-17º.md",
     "dailynote/2026-12-16º.md",
     "dailynote/2026-12-15º.md",
@@ -279,7 +278,4 @@
     "y",
     "Untitled 1.canvas",
     "Untitled.canvas",
-    "T/template/template-newport/template-newport-v2.canvas",
-    "N/NewportTemplate.canvas"
-  ]
-}
+    "T/template/template-newport/templa

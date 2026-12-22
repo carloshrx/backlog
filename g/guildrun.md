@@ -50,4 +50,6 @@ bises
 Softcap 300. Hardcap 500.
 
 
-![](Pasted%20image%2020261221233611.png)
+![](Pasted%20image%2020261221233611.png)![](Screenshot_1.png)
+
+![](Screenshot_2.png)
