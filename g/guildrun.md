@@ -28,7 +28,7 @@ Niklas/Rowen (flex) or Rayna: consume the item to reach 500 def milestone. You c
 - Acumulador (because tank class and +30 def) > 
 
 DPS
-Irini/Nyx (flex) or Ratna
+Irini/Nyx (flex)
 Ratna
 - Magnanima to farm kills faster
 - 
