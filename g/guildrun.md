@@ -16,3 +16,5 @@ Carries
 tank + Sentinel + carry
 skorn/rowan + rayna/kai + dragomir
 skorn/rowan + rayna/kai + hoyong
+
+Skorn: Armor + Status Multiplier itens
