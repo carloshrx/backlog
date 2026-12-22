@@ -13,4 +13,4 @@ Carries
 | Logan           |         |
 | funk            |         |
 
-tank + Sentinel/Warrior + carry
+tank + Sentinel + carry
