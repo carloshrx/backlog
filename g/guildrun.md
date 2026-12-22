@@ -24,8 +24,8 @@ Logan: capuz de ladino + grande machado de guerreiro + grande machado de guerrei
 # Red rift
 
 Tank
-Niklas: consume the item to reach 500 def milestone. You can use Rowen as Flex.
-Acumulador (because tank class and +30 def) > 
+Niklas/Rowen (flex): consume the item to reach 500 def milestone. You can use Rowen as Flex.
+- Acumulador (because tank class and +30 def) > 
 
 DPS
 Irini/Nyx (flex) or Ratna
