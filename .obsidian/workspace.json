@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dailynote/2026-12-21º.md",
+                "file": "g/guildrun.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-21º"
+              "title": "guildrun"
             }
           }
         ],
@@ -103,7 +103,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dailynote/2026-12-21º.md",
+                "file": "g/guildrun.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -224,11 +224,13 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
   "active": "aeb7f6641b4bfff1",
   "lastOpenFiles": [
+    "Pasted image 20261221233611.png",
     "dailynote/2026-12-21º.md",
     "g/guildrun.md",
     "s/saude-dina-medicacao.md",
@@ -264,7 +266,6 @@
     "dailynote/2026-12-7º.md",
     "dailynote/2026-12-6º.md",
     "dailynote/2026-12-5º.md",
-    "dailynote/2026-12-4º.md",
     "a/admin-fin",
     "e/Sem título.canvas",
     "img",
