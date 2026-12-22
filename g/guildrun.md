@@ -25,9 +25,10 @@ Logan: capuz de ladino + grande machado de guerreiro + grande machado de guerrei
 
 Tank
 Niklas: consume the item to reach 500 def milestone. You can use Rowen as Flex.
+Acumulador (because tank class and +30 def) > 
 
 DPS
-Irini or Ratna
+Irini/Nyx (flex) or Ratna
 
 Frost Source: Sal (s+) > Karsu > Gustav
 
