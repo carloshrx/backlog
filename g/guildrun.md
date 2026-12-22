@@ -12,3 +12,5 @@ Carries
 | Yuna (beladona) | capa    |
 | Logan           |         |
 | funk            |         |
+
+tank + Sentinel/Warrior + carry
