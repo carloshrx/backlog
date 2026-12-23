@@ -44,12 +44,17 @@
             "id": "9215bf1dab046307",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.16.2"
+                "file": "g/guildrun.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-book-up",
-              "title": "Notas de Lançamento 1.16.2"
+              "icon": "lucide-file",
+              "title": "guildrun"
             }
           }
         ],
@@ -118,6 +123,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "g/guildrun.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -244,6 +250,7 @@
   },
   "active": "9215bf1dab046307",
   "lastOpenFiles": [
+    "Pasted image 20261223190351.png",
     "g/guildrun.md",
     "dailynote/2026-12-23º.md",
     "Pasted image 20261222234401.png",
@@ -279,7 +286,6 @@
     "dailynote/2026-12-8º.md",
     "dailynote/2026-12-7º.md",
     "dailynote/2026-12-6º.md",
-    "dailynote/2026-12-5º.md",
     "a/admin-fin",
     "e/Sem título.canvas",
     "img",

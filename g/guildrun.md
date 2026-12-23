@@ -52,4 +52,4 @@ Softcap 300. Hardcap 500.
 
 ![](Pasted%20image%2020261221233611.png)![](Screenshot_1.png)
 
-![](Screenshot_2.png)![](Pasted%20image%2020261222223712.png)![](Pasted%20image%2020261222234401.png)
+![](Screenshot_2.png)![](Pasted%20image%2020261222223712.png)![](Pasted%20image%2020261222234401.png)![](Pasted%20image%2020261223190351.png)
