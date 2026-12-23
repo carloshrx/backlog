@@ -52,4 +52,13 @@ Softcap 300. Hardcap 500.
 
 ![](Pasted%20image%2020261221233611.png)![](Screenshot_1.png)
 
-![](Screenshot_2.png)![](Pasted%20image%2020261222223712.png)![](Pasted%20image%2020261222234401.png)![](Pasted%20image%2020261223190351.png)
+![](Screenshot_2.png)![](Pasted%20image%2020261222223712.png)![](Pasted%20image%2020261222234401.png)![](Pasted%20image%2020261223190524.png)
+![](Pasted%20image%2020261223190640.png)![](Pasted%20image%2020261223190709.png)![](Pasted%20image%2020261223190746.png)![](Pasted%20image%2020261223190801.png)
+![](Pasted%20image%2020261223190848.png)![](Pasted%20image%2020261223190902.png)![](Pasted%20image%2020261223190923.png)![](Pasted%20image%2020261223190948.png)
+
+
+![](Pasted%20image%2020261223191011.png)
+
+![](Pasted%20image%2020261223191104.png)![](Pasted%20image%2020261223191030.png)![](Pasted%20image%2020261223191046.png)
+
+![](Pasted%20image%2020261223191159.png)![](Pasted%20image%2020261223191226.png)

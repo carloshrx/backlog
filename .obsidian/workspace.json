@@ -56,6 +56,18 @@
               "icon": "lucide-file",
               "title": "guildrun"
             }
+          },
+          {
+            "id": "8bd707dde84d2c46",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "g/guildrun-sal.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "guildrun-sal"
+            }
           }
         ],
         "currentTab": 2
@@ -123,7 +135,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "g/guildrun.md",
+                "file": "g/guildrun-sal.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -248,17 +260,59 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "9215bf1dab046307",
+  "floating": {
+    "id": "424e0f0c79eeab59",
+    "type": "floating",
+    "children": [
+      {
+        "id": "e6708bbc560bbdba",
+        "type": "window",
+        "children": [
+          {
+            "id": "792e0c9192938281",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "2e364df009129c7d",
+                "type": "leaf",
+                "state": {
+                  "type": "excalidraw",
+                  "state": {
+                    "file": "g/guildrun-sal.md"
+                  },
+                  "icon": "excalidraw-icon",
+                  "title": "guildrun-sal"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 448,
+        "y": 125,
+        "width": 1024,
+        "height": 800,
+        "maximize": true,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "2e364df009129c7d",
   "lastOpenFiles": [
-    "Pasted image 20261223190351.png",
     "g/guildrun.md",
+    "Pasted Image 20261223192027_056.png",
+    "g/guildrun-sal.md",
+    "Pasted Image 20261223192021_871.png",
+    "Pasted Image 20261223192013_453.png",
+    "Pasted Image 20261223191957_374.png",
+    "Pasted Image 20261223191905_501.png",
+    "Pasted Image 20261223191851_049.png",
+    "Pasted Image 20261223191835_344.png",
+    "Pasted Image 20261223191745_003.png",
+    "Pasted Image 20261223191657_997.png",
+    "Pasted Image 20261223191613_056.png",
     "dailynote/2026-12-23º.md",
-    "Pasted image 20261222234401.png",
-    "Pasted image 20261222223712.png",
     "dailynote/2026-12-22º.md",
-    "Screenshot_2.png",
-    "Screenshot_1.png",
-    "Pasted image 20261221233611.png",
     "dailynote/2026-12-21º.md",
     "s/saude-dina-medicacao.md",
     "a/agenda26.md",
@@ -267,11 +321,6 @@
     "dailynote/2026-12-19º.md",
     "i/investigar-proposito.md",
     "g/guildrun-planner.md",
-    "Pasted Image 20261216135920_367.png",
-    "Pasted Image 20261216135828_219.png",
-    "Pasted Image 20261216135728_008.png",
-    "Pasted Image 20261216135644_578.png",
-    "Pasted Image 20261216135617_828.png",
     "m/meliuz.md",
     "dailynote/2026-12-18º.md",
     "dailynote/2026-12-17º.md",
@@ -285,7 +334,6 @@
     "dailynote/2026-12-9º.md",
     "dailynote/2026-12-8º.md",
     "dailynote/2026-12-7º.md",
-    "dailynote/2026-12-6º.md",
     "a/admin-fin",
     "e/Sem título.canvas",
     "img",
