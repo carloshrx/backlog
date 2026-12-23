@@ -29,16 +29,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "g/guildrun.md",
+                "file": "dailynote/2026-12-23º.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "guildrun"
+              "title": "2026-12-23º"
+            }
+          },
+          {
+            "id": "9215bf1dab046307",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notas de Lançamento 1.16.2"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -103,7 +118,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "g/guildrun.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -228,12 +242,13 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "aeb7f6641b4bfff1",
+  "active": "9215bf1dab046307",
   "lastOpenFiles": [
+    "g/guildrun.md",
+    "dailynote/2026-12-23º.md",
     "Pasted image 20261222234401.png",
     "Pasted image 20261222223712.png",
     "dailynote/2026-12-22º.md",
-    "g/guildrun.md",
     "Screenshot_2.png",
     "Screenshot_1.png",
     "Pasted image 20261221233611.png",
@@ -250,7 +265,6 @@
     "Pasted Image 20261216135728_008.png",
     "Pasted Image 20261216135644_578.png",
     "Pasted Image 20261216135617_828.png",
-    "Pasted Image 20261216135758_723.png",
     "m/meliuz.md",
     "dailynote/2026-12-18º.md",
     "dailynote/2026-12-17º.md",
