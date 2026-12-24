@@ -9,3 +9,11 @@ nyx
 Sal (1a opção) ou Karsu (3a opção)
 - item: lata de tinta que aumenta o gelo
 - build:
+
+formação padrão
+
+|     | pimenta |     |     |
+| --- | ------- | --- | --- |
+|     |         | sal | nyx |
+|     |         |     |     |
+adicionar grace/fada no late se moedas
