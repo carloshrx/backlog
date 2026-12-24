@@ -12,8 +12,8 @@ Sal (1a opção) ou Karsu (3a opção)
 
 formação padrão
 
-|     | pimenta |     |     |
-| --- | ------- | --- | --- |
-|     |         | sal | nyx |
-|     |         |     |     |
+|     | pimenta |     |       |
+| --- | ------- | --- | ----- |
+|     |         | sal | nyx   |
+|     |         |     | grace |
 adicionar grace/fada no late se moedas
