@@ -1,0 +1,11 @@
+pimenta
+- item: joelho / esgrima / joelho
+- build:
+
+nyx
+- item:
+- build:
+
+Sal (1a opção) ou Karsu (3a opção)
+- item: lata de tinta que aumenta o gelo
+- build:

@@ -46,7 +46,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dailynote/2026-12-24º.md",
+                "file": "g/guildrun.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -54,7 +54,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-24º"
+              "title": "guildrun"
             }
           }
         ],
@@ -123,7 +123,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dailynote/2026-12-24º.md",
+                "file": "g/guildrun.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -252,6 +252,7 @@
   "lastOpenFiles": [
     "dailynote/2026-12-24º.md",
     "g/guildrun.md",
+    "g/guildrun.md",
     "g/guildrun-sal.md",
     "Pasted Image 20261223210952_989.png",
     "Pasted Image 20261223194308_507.png",
@@ -285,7 +286,6 @@
     "dailynote/2026-12-10º.md",
     "dailynote/2026-12-9º.md",
     "dailynote/2026-12-8º.md",
-    "dailynote/2026-12-7º.md",
     "a/admin-fin",
     "e/Sem título.canvas",
     "img",
