@@ -22,3 +22,7 @@ adicionar grace/fada no late se moedas
 Any tank with Shield/Protection - Kai or Niklas
 Tilly
 Funky > Detonator
+
+- All B Ranks
+- Do NOT buy relics
+- Itemize
