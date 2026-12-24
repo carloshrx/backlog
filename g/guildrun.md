@@ -17,3 +17,8 @@ formação padrão
 |     |         | sal | nyx   |
 |     |         |     | grace |
 adicionar grace/fada no late se moedas
+
+---
+Tank A 
+Tilly
+Funky
