@@ -44,29 +44,10 @@
             "id": "9215bf1dab046307",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "g/guildrun.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "guildrun"
-            }
-          },
-          {
-            "id": "8bd707dde84d2c46",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "g/guildrun-sal.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "guildrun-sal"
+              "title": "Nova aba"
             }
           }
         ],
@@ -135,7 +116,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "g/guildrun-sal.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -256,49 +236,13 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false,
-      "obsidian-excalidraw-plugin:Create new drawing": false
+      "templater-obsidian:Templater": false
     }
   },
-  "floating": {
-    "id": "424e0f0c79eeab59",
-    "type": "floating",
-    "children": [
-      {
-        "id": "e6708bbc560bbdba",
-        "type": "window",
-        "children": [
-          {
-            "id": "792e0c9192938281",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "2e364df009129c7d",
-                "type": "leaf",
-                "state": {
-                  "type": "excalidraw",
-                  "state": {
-                    "file": "g/guildrun-sal.md"
-                  },
-                  "icon": "excalidraw-icon",
-                  "title": "guildrun-sal"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 2012,
-        "y": 174,
-        "width": 1024,
-        "height": 800,
-        "maximize": true,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "2e364df009129c7d",
+  "active": "06071423286f404a",
   "lastOpenFiles": [
+    "g/guildrun.md",
+    "g/guildrun-sal.md",
     "Pasted Image 20261223210952_989.png",
     "Pasted Image 20261223194308_507.png",
     "Pasted Image 20261223193942_388.png",
@@ -309,9 +253,6 @@
     "Pasted Image 20261223192915_387.png",
     "Pasted Image 20261223192844_997.png",
     "Pasted Image 20261223192535_619.png",
-    "Pasted Image 20261223192434_947.png",
-    "g/guildrun.md",
-    "g/guildrun-sal.md",
     "dailynote/2026-12-23º.md",
     "dailynote/2026-12-22º.md",
     "dailynote/2026-12-21º.md",
