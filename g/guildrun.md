@@ -22,8 +22,10 @@ adicionar grace/fada no late se moedas
 Any tank with Shield/Protection - Kai or Niklas
 Kai > audaz
 Tilly > Estilosa >
-Funky > Detonator
+Funky > Detonator >
 
-- All B Ranks
-- Do NOT buy relics
-- Itemize
+Gameplan
+1. All B Ranks;
+2. 500 defense on tank; 
+3. Do NOT buy relics;
+4. Itemize strong dps only;
