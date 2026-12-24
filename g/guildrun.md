@@ -19,6 +19,6 @@ formação padrão
 adicionar grace/fada no late se moedas
 
 ---
-Tank A 
+Any tank with Shield/Protection - Kai or Niklas
 Tilly
-Funky
+Funky > Detonator
