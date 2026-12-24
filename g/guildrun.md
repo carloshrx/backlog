@@ -20,6 +20,7 @@ adicionar grace/fada no late se moedas
 
 ---
 Any tank with Shield/Protection - Kai or Niklas
+Kai > audaz
 Tilly > Estilosa >
 Funky > Detonator
 
