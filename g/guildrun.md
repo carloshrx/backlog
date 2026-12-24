@@ -1,4 +1,4 @@
-pimenta
+pimenta/skorn
 - item: joelho / esgrima / joelho
 - build:
 
