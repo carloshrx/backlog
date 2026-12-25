@@ -29,3 +29,11 @@ Gameplan
 2. 500 defense on tank; 
 3. Do NOT buy relics;
 4. Itemize strong dps only;
+---
+skorn 
+- armor itens and taunt (?)
+
+pimenta (hybrid) 
+- cotovelo, cotovelo, esgrima
+
+karsu (vamp)
