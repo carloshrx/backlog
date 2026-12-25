@@ -36,4 +36,4 @@ skorn
 pimenta (hybrid) 
 - cotovelo, cotovelo, esgrima
 
-karsu (vamp)
+Sal
