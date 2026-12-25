@@ -37,3 +37,12 @@ pimenta (hybrid)
 - cotovelo, cotovelo, esgrima
 
 Sal
+
+---
+fire steam
+
+Niklas hp/ar
+
+Ming ? / pimenta
+
+funke (ap)
