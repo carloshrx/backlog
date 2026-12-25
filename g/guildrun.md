@@ -43,6 +43,6 @@ fire steam
 
 Niklas hp/ar
 
-Ming ? / pimenta
+Ming ? / pimenta (se voce hitar Florete de Dueliste)
 
 funke (ap)
