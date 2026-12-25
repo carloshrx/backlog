@@ -52,10 +52,13 @@ funke (ap)
 Problem #1 to fix 
 - given the importance of tanks in this game, you want to get your Rift Seal for Tanks done ASAP==, this means either ==picking a tank as your first character== or buying one at your first trip in the store if/when possible. I try ==not to reroll on my first store visit==, so if there is no tank offered I usually just make due with what's there, but they are high, HIGH priority just to get this task out of the way.
 
+Pimenta
+Skorn/niklas/Rowan/Kai (backup?)
+
 Problem #2 
 that needs to be fixed and your tank was part of it - being able to kill stuff comfortably. ==The reality of the game is that Mystics and Mages are a bit weak in the first half of Act 1==.
 
-==(Dragomir)==
+==(Dragomir/Yuuna)==
 
 Problem #3
 that also needs to be fixed immediately - don't be broke. ==All of the Heroes and Items/Relics that give you shards are ALMOST as important as having a functional team early on==, and it should be highly emphasized when making your first few hero selections
