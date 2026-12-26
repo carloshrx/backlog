@@ -50,7 +50,7 @@ funke (ap)
 ---
 
 Problem #1 to fix 
-- given the importance of tanks in this game, you want to get your Rift Seal for Tanks done ASAP==, this means either ==picking a tank as your first character== or buying one at your first trip in the store if/when possible. I try ==not to reroll on my first store visit==, so if there is no tank offered I usually just make due with what's there, but they are high, HIGH priority just to get this task out of the way.
+- given the importance of tanks in this game, you want to get your Rift Seal for Tanks done ASAP, ==this means either picking a tank as your first character== or buying one at your first trip in the store if/when possible. I try ==not to reroll on my first store visit==, so if there is no tank offered I usually just make due with what's there, but they are high, HIGH priority just to get this task out of the way.
 
 Pimenta
 Skorn/niklas/Rowan/Kai (backup?)
