@@ -46,7 +46,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dailynote/2026-12-26º.md",
+                "file": "p/poe2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -54,11 +54,23 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-26º"
+              "title": "poe2"
+            }
+          },
+          {
+            "id": "8167c9ced79c6a9b",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "p/poe2-smith.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "poe2-smith"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -123,7 +135,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "dailynote/2026-12-26º.md",
+                "file": "p/poe2-smith.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -248,10 +260,12 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "9215bf1dab046307",
+  "active": "8167c9ced79c6a9b",
   "lastOpenFiles": [
-    "g/guildrun.md",
+    "p/poe2.md",
+    "p/poe2-smith.md",
     "dailynote/2026-12-26º.md",
+    "g/guildrun.md",
     "dailynote/2026-12-25º.md",
     "dailynote/2026-12-24º.md",
     "g/guildrun-sal.md",
@@ -284,8 +298,6 @@
     "dailynote/2026-12-13º.md",
     "dailynote/2026-12-12º.md",
     "dailynote/2026-12-11º.md",
-    "dailynote/2026-12-10º.md",
-    "dailynote/2026-12-9º.md",
     "a/admin-fin",
     "e/Sem título.canvas",
     "img",
