@@ -61,12 +61,12 @@
             "id": "8167c9ced79c6a9b",
             "type": "leaf",
             "state": {
-              "type": "excalidraw-loading",
+              "type": "excalidraw",
               "state": {
                 "file": "p/poe2-smith.md"
               },
-              "icon": "lucide-file",
-              "title": "Loading Excalidraw... poe2-smith"
+              "icon": "excalidraw-icon",
+              "title": "poe2-smith"
             }
           }
         ],
@@ -256,11 +256,14 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
   "active": "8167c9ced79c6a9b",
   "lastOpenFiles": [
+    "dailynote/2026-12-27º.md",
+    "p/poe2-smith.md",
     "Pasted Image 20261226211905_906.png",
     "Pasted Image 20261226211749_115.png",
     "Pasted Image 20261226210511_431.png",
@@ -271,8 +274,6 @@
     "Pasted Image 20261226204143_769.png",
     "Pasted Image 20261226204117_983.png",
     "Pasted Image 20261226204102_648.png",
-    "Pasted Image 20261226204042_890.png",
-    "p/poe2-smith.md",
     "p/poe2.md",
     "dailynote/2026-12-26º.md",
     "g/guildrun.md",
