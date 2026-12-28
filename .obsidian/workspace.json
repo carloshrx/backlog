@@ -61,12 +61,17 @@
             "id": "8167c9ced79c6a9b",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "p/poe2-smith.md"
+                "file": "dailynote/2026-12-28º.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "excalidraw-icon",
-              "title": "poe2-smith"
+              "icon": "lucide-file",
+              "title": "2026-12-28º"
             }
           }
         ],
@@ -135,7 +140,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "p/poe2-smith.md",
+                "file": "dailynote/2026-12-28º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -262,19 +267,19 @@
   },
   "active": "8167c9ced79c6a9b",
   "lastOpenFiles": [
+    "p/poe2-smith.md",
+    "dailynote/2026-12-28º.md",
     "Pasted Image 20261228012755_802.png",
     "Pasted Image 20261227195446_540.png",
     "Pasted Image 20261227195240_217.png",
     "Pasted Image 20261227195043_893.png",
     "Pasted Image 20261227195026_223.png",
     "dailynote/2026-12-27º.md",
-    "p/poe2-smith.md",
     "Pasted Image 20261226211905_906.png",
     "Pasted Image 20261226211749_115.png",
     "Pasted Image 20261226210511_431.png",
     "Pasted Image 20261226204908_660.png",
     "Pasted Image 20261226204727_344.png",
-    "Pasted Image 20261226204526_181.png",
     "p/poe2.md",
     "dailynote/2026-12-26º.md",
     "g/guildrun.md",
