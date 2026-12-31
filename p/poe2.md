@@ -1,3 +1,11 @@
+# Vaal Safe Corruption Sequence
+
+...
+
+- [ ] artificier orb  
+- [ ] Vaal
+# Corrupted implicit modifiers 
+
 Em Path of Exile 2, usar um Vaal Orb corrompe o item de forma permanente (bloqueando a maioria das alterações normais), e os resultados dependem do tipo de alvo — confiram o guia de corrupção Vaal no Mobalytics e a tabela de resultados de corrupção no Maxroll para detalhes atualizados.
 
 [implicit modifiers](https://www.poewiki.net/wiki/List_of_item_corruption_implicit_modifiers)
