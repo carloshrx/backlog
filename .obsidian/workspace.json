@@ -63,7 +63,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "p/poe2.md",
+                "file": "dailynote/2026-12-31º.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -71,7 +71,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "poe2"
+              "title": "2026-12-31º"
             }
           }
         ],
@@ -140,7 +140,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "p/poe2.md",
+                "file": "dailynote/2026-12-31º.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -267,13 +267,14 @@
   },
   "active": "8167c9ced79c6a9b",
   "lastOpenFiles": [
+    "p/poe2.md",
+    "dailynote/2026-12-31º.md",
     "Sem título.base",
     "dailynote/2026-12-30º.md",
     "a/agenda26.md",
     "p/poe2-smith.md",
     "dailynote/2026-12-29º.md",
     "dailynote/2026-12-28º.md",
-    "p/poe2.md",
     "Pasted Image 20261228012755_802.png",
     "Pasted Image 20261227195446_540.png",
     "Pasted Image 20261227195240_217.png",
@@ -313,7 +314,6 @@
     "news.blizzard.com/en-us",
     "news.blizzard.com",
     "z",
-    "y",
     "Untitled 1.canvas",
     "Untitled.canvas",
     "T/template/template-newport/template-newport-v2.canvas",
