@@ -1,8 +1,11 @@
 # Vaal Safe Corruption Sequence
 
 ...
-
-- [ ] artificier orb  
+- [ ] Artificier orb  
+- [ ] Add Runes
+- [ ] Verisium
+- [ ] Desecrate 
+- [ ] War resin
 - [ ] Vaal
 # Corrupted implicit modifiers 
 
